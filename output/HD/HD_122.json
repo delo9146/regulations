@@ -1,0 +1,514 @@
+[
+  {
+    "hd_number": "HD 122",
+    "hd": "HD 122 - Thompson River NOTE: Roundhorn WMA closed Dec 02 - May 01.",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 20,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 122",
+    "hd": "HD 122 - Thompson River NOTE: Roundhorn WMA closed Dec 02 - May 01.",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 20,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 122",
+    "hd": "HD 122 - Thompson River NOTE: Roundhorn WMA closed Dec 02 - May 01.",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 20,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 122",
+    "hd": "HD 122 - Thompson River NOTE: Roundhorn WMA closed Dec 02 - May 01.",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 21,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 122",
+    "hd": "HD 122 - Thompson River NOTE: Roundhorn WMA closed Dec 02 - May 01.",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Oct 31",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 21,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 122",
+    "hd": "HD 122 - Thompson River NOTE: Roundhorn WMA closed Dec 02 - May 01.",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Nov 01-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 22,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 122",
+    "hd": "HD 122 - Thompson River NOTE: Roundhorn WMA closed Dec 02 - May 01.",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 22,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 122",
+    "hd": "HD 122 - Thompson River NOTE: Roundhorn WMA closed Dec 02 - May 01.",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Nov 01-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "permit",
+        "code": "PTHFV"
+      },
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 10,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 10-15 and hunters with a PTHFV.",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 23,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 122",
+    "hd": "HD 122 - Thompson River NOTE: Roundhorn WMA closed Dec 02 - May 01.",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "permit",
+        "code": "PTHFV"
+      },
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 10,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 10-15 and hunters with a PTHFV.",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 23,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 122",
+    "hd": "HD 122 - Thompson River NOTE: Roundhorn WMA closed Dec 02 - May 01.",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "Deer B License: 122-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "June 1",
+    "quota": "100",
+    "quota_range": "50-500",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 24,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 122",
+    "hd": "HD 122 - Thompson River NOTE: Roundhorn WMA closed Dec 02 - May 01.",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "Deer B License: 122-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "100",
+    "quota_range": "50-500",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 24,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 122",
+    "hd": "HD 122 - Thompson River NOTE: Roundhorn WMA closed Dec 02 - May 01.",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "Deer B License: 122-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "100",
+    "quota_range": "50-500",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 24,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 122",
+    "hd": "HD 122 - Thompson River NOTE: Roundhorn WMA closed Dec 02 - May 01.",
+    "region": "Region 1",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 26,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 122",
+    "hd": "HD 122 - Thompson River NOTE: Roundhorn WMA closed Dec 02 - May 01.",
+    "region": "Region 1",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "permit",
+        "code": "PTHFV"
+      }
+    ],
+    "details": "Hunters with a PTHFV.",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 27,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 122",
+    "hd": "HD 122 - Thompson River NOTE: Roundhorn WMA closed Dec 02 - May 01.",
+    "region": "Region 1",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "permit",
+        "code": "PTHFV"
+      }
+    ],
+    "details": "Hunters with a PTHFV.",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 27,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 122",
+    "hd": "HD 122 - Thompson River NOTE: Roundhorn WMA closed Dec 02 - May 01.",
+    "region": "Region 1",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 28,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 122",
+    "hd": "HD 122 - Thompson River NOTE: Roundhorn WMA closed Dec 02 - May 01.",
+    "region": "Region 1",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 28,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 122",
+    "hd": "HD 122 - Thompson River NOTE: Roundhorn WMA closed Dec 02 - May 01.",
+    "region": "Region 1",
+    "species": "Elk",
+    "license": "Elk B License: 122-00",
+    "opportunity": "Antlerless Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "June 1",
+    "quota": "25",
+    "quota_range": "25-300",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 29,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 122",
+    "hd": "HD 122 - Thompson River NOTE: Roundhorn WMA closed Dec 02 - May 01.",
+    "region": "Region 1",
+    "species": "Elk",
+    "license": "Elk B License: 122-00",
+    "opportunity": "Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "25",
+    "quota_range": "25-300",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 29,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 122",
+    "hd": "HD 122 - Thompson River NOTE: Roundhorn WMA closed Dec 02 - May 01.",
+    "region": "Region 1",
+    "species": "Elk",
+    "license": "Elk B License: 122-00",
+    "opportunity": "Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "25",
+    "quota_range": "25-300",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 29,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  }
+]

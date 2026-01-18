@@ -1,0 +1,509 @@
+[
+  {
+    "hd_number": "HD 285",
+    "hd": "HD 285 - Monture NOTE: HD 285 Check Restricted Area Legal Description (p 26-28) Seeley Lake Game Preserve is closed to all hunting.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 60,
+    "table_index": 0,
+    "source_row_index": 14,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      479.0988
+    ]
+  },
+  {
+    "hd_number": "HD 285",
+    "hd": "HD 285 - Monture NOTE: HD 285 Check Restricted Area Legal Description (p 26-28) Seeley Lake Game Preserve is closed to all hunting.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 60,
+    "table_index": 0,
+    "source_row_index": 14,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      479.0988
+    ]
+  },
+  {
+    "hd_number": "HD 285",
+    "hd": "HD 285 - Monture NOTE: HD 285 Check Restricted Area Legal Description (p 26-28) Seeley Lake Game Preserve is closed to all hunting.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 60,
+    "table_index": 0,
+    "source_row_index": 14,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      479.0988
+    ]
+  },
+  {
+    "hd_number": "HD 285",
+    "hd": "HD 285 - Monture NOTE: HD 285 Check Restricted Area Legal Description (p 26-28) Seeley Lake Game Preserve is closed to all hunting.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 60,
+    "table_index": 0,
+    "source_row_index": 15,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      479.0988
+    ]
+  },
+  {
+    "hd_number": "HD 285",
+    "hd": "HD 285 - Monture NOTE: HD 285 Check Restricted Area Legal Description (p 26-28) Seeley Lake Game Preserve is closed to all hunting.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 60,
+    "table_index": 0,
+    "source_row_index": 16,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      479.0988
+    ]
+  },
+  {
+    "hd_number": "HD 285",
+    "hd": "HD 285 - Monture NOTE: HD 285 Check Restricted Area Legal Description (p 26-28) Seeley Lake Game Preserve is closed to all hunting.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 60,
+    "table_index": 0,
+    "source_row_index": 16,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      479.0988
+    ]
+  },
+  {
+    "hd_number": "HD 285",
+    "hd": "HD 285 - Monture NOTE: HD 285 Check Restricted Area Legal Description (p 26-28) Seeley Lake Game Preserve is closed to all hunting.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 10,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 10-15.",
+    "page_1based": 60,
+    "table_index": 0,
+    "source_row_index": 17,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      479.0988
+    ]
+  },
+  {
+    "hd_number": "HD 285",
+    "hd": "HD 285 - Monture NOTE: HD 285 Check Restricted Area Legal Description (p 26-28) Seeley Lake Game Preserve is closed to all hunting.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 10,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 10-15.",
+    "page_1based": 60,
+    "table_index": 0,
+    "source_row_index": 17,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      479.0988
+    ]
+  },
+  {
+    "hd_number": "HD 285",
+    "hd": "HD 285 - Monture NOTE: HD 285 Check Restricted Area Legal Description (p 26-28) Seeley Lake Game Preserve is closed to all hunting.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 285-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "June 1",
+    "quota": "100",
+    "quota_range": "5-200",
+    "conditions": [],
+    "details": "",
+    "page_1based": 60,
+    "table_index": 0,
+    "source_row_index": 18,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      479.0988
+    ]
+  },
+  {
+    "hd_number": "HD 285",
+    "hd": "HD 285 - Monture NOTE: HD 285 Check Restricted Area Legal Description (p 26-28) Seeley Lake Game Preserve is closed to all hunting.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 285-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "100",
+    "quota_range": "5-200",
+    "conditions": [],
+    "details": "",
+    "page_1based": 60,
+    "table_index": 0,
+    "source_row_index": 18,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      479.0988
+    ]
+  },
+  {
+    "hd_number": "HD 285",
+    "hd": "HD 285 - Monture NOTE: HD 285 Check Restricted Area Legal Description (p 26-28) Seeley Lake Game Preserve is closed to all hunting.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 285-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "100",
+    "quota_range": "5-200",
+    "conditions": [],
+    "details": "",
+    "page_1based": 60,
+    "table_index": 0,
+    "source_row_index": 18,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      479.0988
+    ]
+  },
+  {
+    "hd_number": "HD 285",
+    "hd": "HD 285 - Monture NOTE: HD 285 Check Restricted Area Legal Description (p 26-28) Seeley Lake Game Preserve is closed to all hunting.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 60,
+    "table_index": 0,
+    "source_row_index": 20,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      479.0988
+    ]
+  },
+  {
+    "hd_number": "HD 285",
+    "hd": "HD 285 - Monture NOTE: HD 285 Check Restricted Area Legal Description (p 26-28) Seeley Lake Game Preserve is closed to all hunting.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 60,
+    "table_index": 0,
+    "source_row_index": 21,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      479.0988
+    ]
+  },
+  {
+    "hd_number": "HD 285",
+    "hd": "HD 285 - Monture NOTE: HD 285 Check Restricted Area Legal Description (p 26-28) Seeley Lake Game Preserve is closed to all hunting.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 60,
+    "table_index": 0,
+    "source_row_index": 21,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      479.0988
+    ]
+  },
+  {
+    "hd_number": "HD 285",
+    "hd": "HD 285 - Monture NOTE: HD 285 Check Restricted Area Legal Description (p 26-28) Seeley Lake Game Preserve is closed to all hunting.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "permit",
+        "code": "PTHFV"
+      },
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 12,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 12-15 and hunters with a PTHFV.",
+    "page_1based": 60,
+    "table_index": 0,
+    "source_row_index": 22,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      479.0988
+    ]
+  },
+  {
+    "hd_number": "HD 285",
+    "hd": "HD 285 - Monture NOTE: HD 285 Check Restricted Area Legal Description (p 26-28) Seeley Lake Game Preserve is closed to all hunting.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "permit",
+        "code": "PTHFV"
+      },
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 12,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 12-15 and hunters with a PTHFV.",
+    "page_1based": 60,
+    "table_index": 0,
+    "source_row_index": 22,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      479.0988
+    ]
+  },
+  {
+    "hd_number": "HD 285",
+    "hd": "HD 285 - Monture NOTE: HD 285 Check Restricted Area Legal Description (p 26-28) Seeley Lake Game Preserve is closed to all hunting.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 285-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "June 1",
+    "quota": "30",
+    "quota_range": "5-150",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private lands, excluding Nature Conservancy lands/Montana Checkerboard lands.",
+    "page_1based": 60,
+    "table_index": 0,
+    "source_row_index": 23,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      479.0988
+    ]
+  },
+  {
+    "hd_number": "HD 285",
+    "hd": "HD 285 - Monture NOTE: HD 285 Check Restricted Area Legal Description (p 26-28) Seeley Lake Game Preserve is closed to all hunting.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 285-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "30",
+    "quota_range": "5-150",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private lands, excluding Nature Conservancy lands/Montana Checkerboard lands.",
+    "page_1based": 60,
+    "table_index": 0,
+    "source_row_index": 23,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      479.0988
+    ]
+  },
+  {
+    "hd_number": "HD 285",
+    "hd": "HD 285 - Monture NOTE: HD 285 Check Restricted Area Legal Description (p 26-28) Seeley Lake Game Preserve is closed to all hunting.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 285-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "30",
+    "quota_range": "5-150",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private lands, excluding Nature Conservancy lands/Montana Checkerboard lands.",
+    "page_1based": 60,
+    "table_index": 0,
+    "source_row_index": 23,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      479.0988
+    ]
+  }
+]

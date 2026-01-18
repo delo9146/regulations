@@ -1,0 +1,632 @@
+[
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 4,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  },
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 4,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  },
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 4,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  },
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private land.",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 5,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  },
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private land.",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 5,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  },
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private land.",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 5,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  },
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 6,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  },
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 6,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  },
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 6,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  },
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "Deer B License: 007-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "June 1",
+    "quota": "6,000",
+    "quota_range": "1,000- 10,000",
+    "conditions": [],
+    "details": "Valid in all Region 7 HDs.",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 7,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  },
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "Deer B License: 007-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "6,000",
+    "quota_range": "1,000- 10,000",
+    "conditions": [],
+    "details": "Valid in all Region 7 HDs.",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 7,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  },
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "Deer B License: 007-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "6,000",
+    "quota_range": "1,000- 10,000",
+    "conditions": [],
+    "details": "Valid in all Region 7 HDs.",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 7,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  },
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "Deer B License: 007-03",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "June 1",
+    "quota": "1,000",
+    "quota_range": "1,000- 11,000",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private lands. Valid in all Region 7 HDs.",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 8,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  },
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "Deer B License: 007-03",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "1,000",
+    "quota_range": "1,000- 11,000",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private lands. Valid in all Region 7 HDs.",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 8,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  },
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "Deer B License: 007-03",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "1,000",
+    "quota_range": "1,000- 11,000",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private lands. Valid in all Region 7 HDs.",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 8,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  },
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "Elk Permit: 700-20",
+    "opportunity": "Either-sex Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "April 1",
+    "quota": "250",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "Permit must be used with a valid General Elk License. Holders may not hunt Antlered Elk in any other HD during these described season dates.",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 10,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  },
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "Elk Permit: 700-20",
+    "opportunity": "Either-sex Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "April 1",
+    "quota": "250",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "Permit must be used with a valid General Elk License. Holders may not hunt Antlered Elk in any other HD during these described season dates.",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 10,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  },
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "Elk Permit: 700-20",
+    "opportunity": "Either-sex Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "April 1",
+    "quota": "250",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "Permit must be used with a valid General Elk License. Holders may not hunt Antlered Elk in any other HD during these described season dates.",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 10,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  },
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "Elk Permit: 700-21",
+    "opportunity": "Either-sex Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "April 1",
+    "quota": "800",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "1st and 2nd choice only. Permit must be used with a valid General Elk License. Holders may not hunt Antlered Elk in any other HD during these described season dates.",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 11,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  },
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "Elk B License: 700-00",
+    "opportunity": "Antlerless Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "June 1",
+    "quota": "700",
+    "quota_range": "300- 700",
+    "conditions": [],
+    "details": "",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 12,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  },
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "Elk B License: 700-00",
+    "opportunity": "Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "700",
+    "quota_range": "300- 700",
+    "conditions": [],
+    "details": "",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 12,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  },
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "Elk B License: 700-00",
+    "opportunity": "Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "700",
+    "quota_range": "300- 700",
+    "conditions": [],
+    "details": "",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 12,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  },
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "Elk B License: 007-00",
+    "opportunity": "Antlerless Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "June 1",
+    "quota": "800",
+    "quota_range": "500- 1,500",
+    "conditions": [],
+    "details": "Valid in all Region 7 HDs.",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 13,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  },
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "Elk B License: 007-00",
+    "opportunity": "Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "800",
+    "quota_range": "500- 1,500",
+    "conditions": [],
+    "details": "Not valid on National Forest lands or CMR Refuge. Valid in all Region 7 HDs.",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 14,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  },
+  {
+    "hd_number": "HD 700",
+    "hd": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "region": "Region 7",
+    "species": "Deer",
+    "license": "Elk B License: 007-00",
+    "opportunity": "Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "800",
+    "quota_range": "500- 1,500",
+    "conditions": [],
+    "details": "Not valid on National Forest lands or CMR Refuge. Valid in all Region 7 HDs.",
+    "page_1based": 114,
+    "table_index": 0,
+    "source_row_index": 14,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      388.0
+    ]
+  }
+]

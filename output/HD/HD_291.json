@@ -1,0 +1,602 @@
+[
+  {
+    "hd_number": "HD 291",
+    "hd": "HD 291 - East Garnet Range",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 61,
+    "table_index": 0,
+    "source_row_index": 15,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.6173
+    ]
+  },
+  {
+    "hd_number": "HD 291",
+    "hd": "HD 291 - East Garnet Range",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 61,
+    "table_index": 0,
+    "source_row_index": 16,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.6173
+    ]
+  },
+  {
+    "hd_number": "HD 291",
+    "hd": "HD 291 - East Garnet Range",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 61,
+    "table_index": 0,
+    "source_row_index": 16,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.6173
+    ]
+  },
+  {
+    "hd_number": "HD 291",
+    "hd": "HD 291 - East Garnet Range",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 10,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 10-15.",
+    "page_1based": 61,
+    "table_index": 0,
+    "source_row_index": 17,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.6173
+    ]
+  },
+  {
+    "hd_number": "HD 291",
+    "hd": "HD 291 - East Garnet Range",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 10,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 10-15.",
+    "page_1based": 61,
+    "table_index": 0,
+    "source_row_index": 17,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.6173
+    ]
+  },
+  {
+    "hd_number": "HD 291",
+    "hd": "HD 291 - East Garnet Range",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer Permit: 291-50",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "April 1",
+    "quota": "30",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "Permit must be used with a valid General Deer License. Holders may not hunt Antlered Buck Mule Deer in any other HD.",
+    "page_1based": 61,
+    "table_index": 0,
+    "source_row_index": 18,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.6173
+    ]
+  },
+  {
+    "hd_number": "HD 291",
+    "hd": "HD 291 - East Garnet Range",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer Permit: 291-50",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "April 1",
+    "quota": "30",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "Permit must be used with a valid General Deer License. Holders may not hunt Antlered Buck Mule Deer in any other HD.",
+    "page_1based": 61,
+    "table_index": 0,
+    "source_row_index": 18,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.6173
+    ]
+  },
+  {
+    "hd_number": "HD 291",
+    "hd": "HD 291 - East Garnet Range",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer Permit: 291-50",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "April 1",
+    "quota": "30",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "Permit must be used with a valid General Deer License. Holders may not hunt Antlered Buck Mule Deer in any other HD.",
+    "page_1based": 61,
+    "table_index": 0,
+    "source_row_index": 18,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.6173
+    ]
+  },
+  {
+    "hd_number": "HD 291",
+    "hd": "HD 291 - East Garnet Range",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer Permit: 291-51",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "April 1",
+    "quota": "30",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 12,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 12-15. Permit must be used with a valid General Deer License. Holders may not hunt Antlered Buck Mule Deer in any other HD.",
+    "page_1based": 61,
+    "table_index": 0,
+    "source_row_index": 19,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.6173
+    ]
+  },
+  {
+    "hd_number": "HD 291",
+    "hd": "HD 291 - East Garnet Range",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer Permit: 291-51",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "April 1",
+    "quota": "30",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 12,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 12-15. Permit must be used with a valid General Deer License. Holders may not hunt Antlered Buck Mule Deer in any other HD.",
+    "page_1based": 61,
+    "table_index": 0,
+    "source_row_index": 19,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.6173
+    ]
+  },
+  {
+    "hd_number": "HD 291",
+    "hd": "HD 291 - East Garnet Range",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer Permit: 291-51",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "April 1",
+    "quota": "30",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 12,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 12-15. Permit must be used with a valid General Deer License. Holders may not hunt Antlered Buck Mule Deer in any other HD.",
+    "page_1based": 61,
+    "table_index": 0,
+    "source_row_index": 19,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.6173
+    ]
+  },
+  {
+    "hd_number": "HD 291",
+    "hd": "HD 291 - East Garnet Range",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 291-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "June 1",
+    "quota": "50",
+    "quota_range": "5-200",
+    "conditions": [],
+    "details": "",
+    "page_1based": 61,
+    "table_index": 0,
+    "source_row_index": 20,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.6173
+    ]
+  },
+  {
+    "hd_number": "HD 291",
+    "hd": "HD 291 - East Garnet Range",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 291-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "50",
+    "quota_range": "5-200",
+    "conditions": [],
+    "details": "",
+    "page_1based": 61,
+    "table_index": 0,
+    "source_row_index": 20,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.6173
+    ]
+  },
+  {
+    "hd_number": "HD 291",
+    "hd": "HD 291 - East Garnet Range",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 291-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "50",
+    "quota_range": "5-200",
+    "conditions": [],
+    "details": "",
+    "page_1based": 61,
+    "table_index": 0,
+    "source_row_index": 20,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.6173
+    ]
+  },
+  {
+    "hd_number": "HD 291",
+    "hd": "HD 291 - East Garnet Range",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 61,
+    "table_index": 0,
+    "source_row_index": 22,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.6173
+    ]
+  },
+  {
+    "hd_number": "HD 291",
+    "hd": "HD 291 - East Garnet Range",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 61,
+    "table_index": 0,
+    "source_row_index": 23,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.6173
+    ]
+  },
+  {
+    "hd_number": "HD 291",
+    "hd": "HD 291 - East Garnet Range",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 61,
+    "table_index": 0,
+    "source_row_index": 23,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.6173
+    ]
+  },
+  {
+    "hd_number": "HD 291",
+    "hd": "HD 291 - East Garnet Range",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "permit",
+        "code": "PTHFV"
+      },
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 12,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 12-15 and hunters with a PTHFV.",
+    "page_1based": 61,
+    "table_index": 0,
+    "source_row_index": 24,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.6173
+    ]
+  },
+  {
+    "hd_number": "HD 291",
+    "hd": "HD 291 - East Garnet Range",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "permit",
+        "code": "PTHFV"
+      },
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 12,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 12-15 and hunters with a PTHFV.",
+    "page_1based": 61,
+    "table_index": 0,
+    "source_row_index": 24,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.6173
+    ]
+  },
+  {
+    "hd_number": "HD 291",
+    "hd": "HD 291 - East Garnet Range",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 291-03",
+    "opportunity": "Antlerless Elk",
+    "season_type": "early",
+    "season_dates_text": "Aug 15-Oct 24",
+    "apply_by": "June 1",
+    "quota": "250",
+    "quota_range": "5-600",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private lands.",
+    "page_1based": 61,
+    "table_index": 0,
+    "source_row_index": 25,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.6173
+    ]
+  },
+  {
+    "hd_number": "HD 291",
+    "hd": "HD 291 - East Garnet Range",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 291-03",
+    "opportunity": "Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "250",
+    "quota_range": "5-600",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private lands.",
+    "page_1based": 61,
+    "table_index": 0,
+    "source_row_index": 25,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.6173
+    ]
+  },
+  {
+    "hd_number": "HD 291",
+    "hd": "HD 291 - East Garnet Range",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 291-03",
+    "opportunity": "Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "250",
+    "quota_range": "5-600",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private lands.",
+    "page_1based": 61,
+    "table_index": 0,
+    "source_row_index": 25,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.6173
+    ]
+  }
+]

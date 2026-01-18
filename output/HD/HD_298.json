@@ -1,0 +1,396 @@
+[
+  {
+    "hd_number": "HD 298",
+    "hd": "HD 298 - Ovando-Helmville",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 62,
+    "table_index": 0,
+    "source_row_index": 27,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      559.2794
+    ]
+  },
+  {
+    "hd_number": "HD 298",
+    "hd": "HD 298 - Ovando-Helmville",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 16",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 62,
+    "table_index": 0,
+    "source_row_index": 27,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      559.2794
+    ]
+  },
+  {
+    "hd_number": "HD 298",
+    "hd": "HD 298 - Ovando-Helmville",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 62,
+    "table_index": 0,
+    "source_row_index": 28,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      559.2794
+    ]
+  },
+  {
+    "hd_number": "HD 298",
+    "hd": "HD 298 - Ovando-Helmville",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Nov 22-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 62,
+    "table_index": 0,
+    "source_row_index": 28,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      559.2794
+    ]
+  },
+  {
+    "hd_number": "HD 298",
+    "hd": "HD 298 - Ovando-Helmville",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 62,
+    "table_index": 0,
+    "source_row_index": 28,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      559.2794
+    ]
+  },
+  {
+    "hd_number": "HD 298",
+    "hd": "HD 298 - Ovando-Helmville",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 62,
+    "table_index": 0,
+    "source_row_index": 29,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      559.2794
+    ]
+  },
+  {
+    "hd_number": "HD 298",
+    "hd": "HD 298 - Ovando-Helmville",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Nov 03-Nov 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 10,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 10-15.",
+    "page_1based": 62,
+    "table_index": 0,
+    "source_row_index": 30,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      559.2794
+    ]
+  },
+  {
+    "hd_number": "HD 298",
+    "hd": "HD 298 - Ovando-Helmville",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 10,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 10-15.",
+    "page_1based": 62,
+    "table_index": 0,
+    "source_row_index": 30,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      559.2794
+    ]
+  },
+  {
+    "hd_number": "HD 298",
+    "hd": "HD 298 - Ovando-Helmville - Continued",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 63,
+    "table_index": 0,
+    "source_row_index": 3,
+    "bbox": [
+      43.12,
+      37.0,
+      728.0,
+      412.4399000000001
+    ]
+  },
+  {
+    "hd_number": "HD 298",
+    "hd": "HD 298 - Ovando-Helmville - Continued",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 63,
+    "table_index": 0,
+    "source_row_index": 3,
+    "bbox": [
+      43.12,
+      37.0,
+      728.0,
+      412.4399000000001
+    ]
+  },
+  {
+    "hd_number": "HD 298",
+    "hd": "HD 298 - Ovando-Helmville - Continued",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 63,
+    "table_index": 0,
+    "source_row_index": 3,
+    "bbox": [
+      43.12,
+      37.0,
+      728.0,
+      412.4399000000001
+    ]
+  },
+  {
+    "hd_number": "HD 298",
+    "hd": "HD 298 - Ovando-Helmville - Continued",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 290-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "early",
+    "season_dates_text": "Aug 15-Sep 05",
+    "apply_by": "June 1",
+    "quota": "200",
+    "quota_range": "5-500",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Valid on private land only excluding Nature Conservancy lands. Also valid in HD 290 with restrictions. See HD 290 for more info.",
+    "page_1based": 63,
+    "table_index": 0,
+    "source_row_index": 4,
+    "bbox": [
+      43.12,
+      37.0,
+      728.0,
+      412.4399000000001
+    ]
+  },
+  {
+    "hd_number": "HD 298",
+    "hd": "HD 298 - Ovando-Helmville - Continued",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 290-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "June 1",
+    "quota": "200",
+    "quota_range": "5-500",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Valid on private land only excluding Nature Conservancy lands. Also valid in HD 290 with restrictions. See HD 290 for more info.",
+    "page_1based": 63,
+    "table_index": 0,
+    "source_row_index": 4,
+    "bbox": [
+      43.12,
+      37.0,
+      728.0,
+      412.4399000000001
+    ]
+  },
+  {
+    "hd_number": "HD 298",
+    "hd": "HD 298 - Ovando-Helmville - Continued",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 290-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "200",
+    "quota_range": "5-500",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Valid on private land only excluding Nature Conservancy lands. Also valid in HD 290 with restrictions. See HD 290 for more info.",
+    "page_1based": 63,
+    "table_index": 0,
+    "source_row_index": 4,
+    "bbox": [
+      43.12,
+      37.0,
+      728.0,
+      412.4399000000001
+    ]
+  },
+  {
+    "hd_number": "HD 298",
+    "hd": "HD 298 - Ovando-Helmville - Continued",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 290-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "late",
+    "season_dates_text": "Dec 01-Jan 08",
+    "apply_by": "June 1",
+    "quota": "200",
+    "quota_range": "5-500",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Valid on private land only excluding Nature Conservancy lands. Also valid in HD 290 with restrictions. See HD 290 for more info.",
+    "page_1based": 63,
+    "table_index": 0,
+    "source_row_index": 4,
+    "bbox": [
+      43.12,
+      37.0,
+      728.0,
+      412.4399000000001
+    ]
+  }
+]

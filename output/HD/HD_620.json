@@ -1,0 +1,742 @@
+[
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 13,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 13,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 13,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private land.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 14,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private land.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 14,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private land.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 14,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 15,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 15,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 15,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Deer B License: 620-00",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "June 1",
+    "quota": "100",
+    "quota_range": "50- 2,000",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private land in HD 620.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 16,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Deer B License: 620-00",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "100",
+    "quota_range": "50- 2,000",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private land in HD 620.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 16,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Deer B License: 620-00",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "100",
+    "quota_range": "50- 2,000",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private land in HD 620.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 16,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Deer B License: 006-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [],
+    "details": "Up to three per hunter. Valid in all R6 HDs.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 17,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Deer B License: 006-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [],
+    "details": "Up to three per hunter. Valid in all R6 HDs.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 17,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Deer B License: 006-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [],
+    "details": "Up to three per hunter. Valid in all R6 HDs.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 17,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Elk Permit: 620-20",
+    "opportunity": "Either-sex Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "April 1",
+    "quota": "70",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "Only valid in HDs 620, 621 and 622. Not valid on CMR refuge. Permit must be used with a valid General Elk License. Holders may not hunt Antlered Elk in any other HD during these described season dates.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 19,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Elk Permit: 620-20",
+    "opportunity": "Either-sex Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "April 1",
+    "quota": "70",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "Only valid in HDs 620, 621 and 622. Not valid on CMR refuge. Permit must be used with a valid General Elk License. Holders may not hunt Antlered Elk in any other HD during these described season dates.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 19,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Elk Permit: 620-21",
+    "opportunity": "Either-sex Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "April 1",
+    "quota": "1,500",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "1st and 2nd choice only. Only valid in HDs 620, 621, and 622. Permit must be used with a valid General Elk License. Holders may not hunt Antlered Elk in any other HD during these described season dates.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 20,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Elk B License: 698-00",
+    "opportunity": "Antlerless Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "June 1",
+    "quota": "100",
+    "quota_range": "100- 500",
+    "conditions": [],
+    "details": "Valid in HDs 620, 621, 622. Not valid on CMR refuge.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 21,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Elk B License: 698-00",
+    "opportunity": "Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "100",
+    "quota_range": "100- 500",
+    "conditions": [],
+    "details": "Valid in HDs 620, 621, 622. Not valid on CMR refuge.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 21,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Elk B License: 698-00",
+    "opportunity": "Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "100",
+    "quota_range": "100- 500",
+    "conditions": [],
+    "details": "Valid in HDs 620, 621, 622. Not valid on CMR refuge.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 21,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Elk B License: 621-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "June 1",
+    "quota": "100",
+    "quota_range": "100-600",
+    "conditions": [],
+    "details": "Only valid in HD 620 and HD 621.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 22,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Elk B License: 621-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "100",
+    "quota_range": "100-600",
+    "conditions": [],
+    "details": "Only valid in HD 620 and HD 621.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 22,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Elk B License: 621-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "100",
+    "quota_range": "100-600",
+    "conditions": [],
+    "details": "Only valid in HD 620 and HD 621.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 22,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Elk B License: 622-00",
+    "opportunity": "Antlerless Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "June 1",
+    "quota": "50",
+    "quota_range": "50-1,000",
+    "conditions": [],
+    "details": "Only valid in HDs 620 and 622.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 23,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Elk B License: 622-00",
+    "opportunity": "Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "50",
+    "quota_range": "50-1,000",
+    "conditions": [],
+    "details": "Only valid in HDs 620 and 622.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 23,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Elk B License: 622-00",
+    "opportunity": "Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "50",
+    "quota_range": "50-1,000",
+    "conditions": [],
+    "details": "Only valid in HDs 620 and 622.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 23,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Elk B License: 699-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 23-Nov 30",
+    "apply_by": "June 1",
+    "quota": "150",
+    "quota_range": "50-500",
+    "conditions": [
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 12,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 12-15. Only valid in HDs 620, 621, 622, 630 and 690.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 24,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 620",
+    "hd": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Elk B License: 699-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "150",
+    "quota_range": "50-500",
+    "conditions": [
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 12,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 12-15. Only valid in HDs 620, 621, 622, 630 and 690.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 24,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  }
+]

@@ -1,0 +1,543 @@
+[
+  {
+    "hd_number": "HD 121",
+    "hd": "HD 121 - West Clark Fork NOTE: Bull River WMA closed Dec 02 - May 15; Mount Silcox WMA closed Dec 02 - Apr 01.",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 7,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 121",
+    "hd": "HD 121 - West Clark Fork NOTE: Bull River WMA closed Dec 02 - May 15; Mount Silcox WMA closed Dec 02 - Apr 01.",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 7,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 121",
+    "hd": "HD 121 - West Clark Fork NOTE: Bull River WMA closed Dec 02 - May 15; Mount Silcox WMA closed Dec 02 - Apr 01.",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 7,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 121",
+    "hd": "HD 121 - West Clark Fork NOTE: Bull River WMA closed Dec 02 - May 15; Mount Silcox WMA closed Dec 02 - Apr 01.",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 8,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 121",
+    "hd": "HD 121 - West Clark Fork NOTE: Bull River WMA closed Dec 02 - May 15; Mount Silcox WMA closed Dec 02 - Apr 01.",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Oct 31",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 8,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 121",
+    "hd": "HD 121 - West Clark Fork NOTE: Bull River WMA closed Dec 02 - May 15; Mount Silcox WMA closed Dec 02 - Apr 01.",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Nov 01-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 9,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 121",
+    "hd": "HD 121 - West Clark Fork NOTE: Bull River WMA closed Dec 02 - May 15; Mount Silcox WMA closed Dec 02 - Apr 01.",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 9,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 121",
+    "hd": "HD 121 - West Clark Fork NOTE: Bull River WMA closed Dec 02 - May 15; Mount Silcox WMA closed Dec 02 - Apr 01.",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Nov 01-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "permit",
+        "code": "PTHFV"
+      },
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 10,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 10-15 and hunters with a PTHFV.",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 10,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 121",
+    "hd": "HD 121 - West Clark Fork NOTE: Bull River WMA closed Dec 02 - May 15; Mount Silcox WMA closed Dec 02 - Apr 01.",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "permit",
+        "code": "PTHFV"
+      },
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 10,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 10-15 and hunters with a PTHFV.",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 10,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 121",
+    "hd": "HD 121 - West Clark Fork NOTE: Bull River WMA closed Dec 02 - May 15; Mount Silcox WMA closed Dec 02 - Apr 01.",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "Deer B License: 121-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "June 1",
+    "quota": "150",
+    "quota_range": "25- 1,500",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 11,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 121",
+    "hd": "HD 121 - West Clark Fork NOTE: Bull River WMA closed Dec 02 - May 15; Mount Silcox WMA closed Dec 02 - Apr 01.",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "Deer B License: 121-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "150",
+    "quota_range": "25- 1,500",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 11,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 121",
+    "hd": "HD 121 - West Clark Fork NOTE: Bull River WMA closed Dec 02 - May 15; Mount Silcox WMA closed Dec 02 - Apr 01.",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "Deer B License: 121-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "150",
+    "quota_range": "25- 1,500",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 11,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 121",
+    "hd": "HD 121 - West Clark Fork NOTE: Bull River WMA closed Dec 02 - May 15; Mount Silcox WMA closed Dec 02 - Apr 01.",
+    "region": "Region 1",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 13,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 121",
+    "hd": "HD 121 - West Clark Fork NOTE: Bull River WMA closed Dec 02 - May 15; Mount Silcox WMA closed Dec 02 - Apr 01.",
+    "region": "Region 1",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "permit",
+        "code": "PTHFV"
+      }
+    ],
+    "details": "Hunters with a PTHFV.",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 14,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 121",
+    "hd": "HD 121 - West Clark Fork NOTE: Bull River WMA closed Dec 02 - May 15; Mount Silcox WMA closed Dec 02 - Apr 01.",
+    "region": "Region 1",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "permit",
+        "code": "PTHFV"
+      }
+    ],
+    "details": "Hunters with a PTHFV.",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 14,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 121",
+    "hd": "HD 121 - West Clark Fork NOTE: Bull River WMA closed Dec 02 - May 15; Mount Silcox WMA closed Dec 02 - Apr 01.",
+    "region": "Region 1",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 15,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 121",
+    "hd": "HD 121 - West Clark Fork NOTE: Bull River WMA closed Dec 02 - May 15; Mount Silcox WMA closed Dec 02 - Apr 01.",
+    "region": "Region 1",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 15,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 121",
+    "hd": "HD 121 - West Clark Fork NOTE: Bull River WMA closed Dec 02 - May 15; Mount Silcox WMA closed Dec 02 - Apr 01.",
+    "region": "Region 1",
+    "species": "Elk",
+    "license": "Elk B License: 121-00",
+    "opportunity": "Antlerless Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "June 1",
+    "quota": "150",
+    "quota_range": "50- 2,000",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 16,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 121",
+    "hd": "HD 121 - West Clark Fork NOTE: Bull River WMA closed Dec 02 - May 15; Mount Silcox WMA closed Dec 02 - Apr 01.",
+    "region": "Region 1",
+    "species": "Elk",
+    "license": "Elk B License: 121-00",
+    "opportunity": "Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "150",
+    "quota_range": "50- 2,000",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 16,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 121",
+    "hd": "HD 121 - West Clark Fork NOTE: Bull River WMA closed Dec 02 - May 15; Mount Silcox WMA closed Dec 02 - Apr 01.",
+    "region": "Region 1",
+    "species": "Elk",
+    "license": "Elk B License: 121-00",
+    "opportunity": "Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "150",
+    "quota_range": "50- 2,000",
+    "conditions": [],
+    "details": "",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 16,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  },
+  {
+    "hd_number": "HD 121",
+    "hd": "HD 121 - West Clark Fork NOTE: Bull River WMA closed Dec 02 - May 15; Mount Silcox WMA closed Dec 02 - Apr 01.",
+    "region": "Region 1",
+    "species": "Elk",
+    "license": "Elk B License: 121-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "late",
+    "season_dates_text": "Dec 01-Feb 15",
+    "apply_by": "June 1",
+    "quota": "20",
+    "quota_range": "5-100",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private land.",
+    "page_1based": 43,
+    "table_index": 0,
+    "source_row_index": 17,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      520.5417
+    ]
+  }
+]

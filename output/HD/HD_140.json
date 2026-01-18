@@ -1,0 +1,280 @@
+[
+  {
+    "hd_number": "HD 140",
+    "hd": "HD 140 - Lower South Fork",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 45,
+    "table_index": 0,
+    "source_row_index": 14,
+    "bbox": [
+      43.879999999999995,
+      37.0,
+      728.76,
+      522.6835
+    ]
+  },
+  {
+    "hd_number": "HD 140",
+    "hd": "HD 140 - Lower South Fork",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 45,
+    "table_index": 0,
+    "source_row_index": 14,
+    "bbox": [
+      43.879999999999995,
+      37.0,
+      728.76,
+      522.6835
+    ]
+  },
+  {
+    "hd_number": "HD 140",
+    "hd": "HD 140 - Lower South Fork",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 45,
+    "table_index": 0,
+    "source_row_index": 14,
+    "bbox": [
+      43.879999999999995,
+      37.0,
+      728.76,
+      522.6835
+    ]
+  },
+  {
+    "hd_number": "HD 140",
+    "hd": "HD 140 - Lower South Fork",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 45,
+    "table_index": 0,
+    "source_row_index": 15,
+    "bbox": [
+      43.879999999999995,
+      37.0,
+      728.76,
+      522.6835
+    ]
+  },
+  {
+    "hd_number": "HD 140",
+    "hd": "HD 140 - Lower South Fork",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 45,
+    "table_index": 0,
+    "source_row_index": 16,
+    "bbox": [
+      43.879999999999995,
+      37.0,
+      728.76,
+      522.6835
+    ]
+  },
+  {
+    "hd_number": "HD 140",
+    "hd": "HD 140 - Lower South Fork",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 45,
+    "table_index": 0,
+    "source_row_index": 16,
+    "bbox": [
+      43.879999999999995,
+      37.0,
+      728.76,
+      522.6835
+    ]
+  },
+  {
+    "hd_number": "HD 140",
+    "hd": "HD 140 - Lower South Fork",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 10,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 10-15.",
+    "page_1based": 45,
+    "table_index": 0,
+    "source_row_index": 17,
+    "bbox": [
+      43.879999999999995,
+      37.0,
+      728.76,
+      522.6835
+    ]
+  },
+  {
+    "hd_number": "HD 140",
+    "hd": "HD 140 - Lower South Fork",
+    "region": "Region 1",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 10,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 10-15.",
+    "page_1based": 45,
+    "table_index": 0,
+    "source_row_index": 17,
+    "bbox": [
+      43.879999999999995,
+      37.0,
+      728.76,
+      522.6835
+    ]
+  },
+  {
+    "hd_number": "HD 140",
+    "hd": "HD 140 - Lower South Fork",
+    "region": "Region 1",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 45,
+    "table_index": 0,
+    "source_row_index": 19,
+    "bbox": [
+      43.879999999999995,
+      37.0,
+      728.76,
+      522.6835
+    ]
+  },
+  {
+    "hd_number": "HD 140",
+    "hd": "HD 140 - Lower South Fork",
+    "region": "Region 1",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 45,
+    "table_index": 0,
+    "source_row_index": 20,
+    "bbox": [
+      43.879999999999995,
+      37.0,
+      728.76,
+      522.6835
+    ]
+  },
+  {
+    "hd_number": "HD 140",
+    "hd": "HD 140 - Lower South Fork",
+    "region": "Region 1",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 45,
+    "table_index": 0,
+    "source_row_index": 20,
+    "bbox": [
+      43.879999999999995,
+      37.0,
+      728.76,
+      522.6835
+    ]
+  }
+]

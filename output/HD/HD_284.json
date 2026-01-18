@@ -1,0 +1,74 @@
+[
+  {
+    "hd_number": "HD 284",
+    "hd": "HD 284 - Lincoln Archery District NOTE: HD 284 Check Restricted Area Legal Description (p 26-28) Lincoln Closed Area; Deer and Elk hunting is restricted to ArchEquip Only.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Sep 06-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "ArchEquip only.",
+    "page_1based": 60,
+    "table_index": 0,
+    "source_row_index": 8,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      479.0988
+    ]
+  },
+  {
+    "hd_number": "HD 284",
+    "hd": "HD 284 - Lincoln Archery District NOTE: HD 284 Check Restricted Area Legal Description (p 26-28) Lincoln Closed Area; Deer and Elk hunting is restricted to ArchEquip Only.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Sep 06-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "ArchEquip only.",
+    "page_1based": 60,
+    "table_index": 0,
+    "source_row_index": 9,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      479.0988
+    ]
+  },
+  {
+    "hd_number": "HD 284",
+    "hd": "HD 284 - Lincoln Archery District NOTE: HD 284 Check Restricted Area Legal Description (p 26-28) Lincoln Closed Area; Deer and Elk hunting is restricted to ArchEquip Only.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Sep 06-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "ArchEquip only.",
+    "page_1based": 60,
+    "table_index": 0,
+    "source_row_index": 11,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      479.0988
+    ]
+  }
+]

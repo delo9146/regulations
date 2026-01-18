@@ -1,0 +1,1035 @@
+[
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 3,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 3,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 3,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "early",
+    "season_dates_text": "Aug 15-Sep 05",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "ArchEquip only.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 4,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "ArchEquip only.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 4,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 20-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "ArchEquip only.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 4,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "late",
+    "season_dates_text": "Dec 01-Jan 15",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "ArchEquip only.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 4,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer Permit: 262-51",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "April 1",
+    "quota": "20",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "Permit must be used with a valid General Deer License. Holders may not hunt Antlered Buck Mule Deer in any other HD.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 5,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer Permit: 262-51",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "April 1",
+    "quota": "20",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "Permit must be used with a valid General Deer License. Holders may not hunt Antlered Buck Mule Deer in any other HD.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 5,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer Permit: 262-51",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "April 1",
+    "quota": "20",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "Permit must be used with a valid General Deer License. Holders may not hunt Antlered Buck Mule Deer in any other HD.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 5,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer Permit: 262-52",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "April 1",
+    "quota": "10",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 12,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 12-15. Permit must be used with a valid General Deer License. Holders may not hunt Antlered Buck Mule Deer in any other HD.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 6,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer Permit: 262-52",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "April 1",
+    "quota": "10",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 12,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 12-15. Permit must be used with a valid General Deer License. Holders may not hunt Antlered Buck Mule Deer in any other HD.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 6,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer Permit: 262-52",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "April 1",
+    "quota": "10",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 12,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 12-15. Permit must be used with a valid General Deer License. Holders may not hunt Antlered Buck Mule Deer in any other HD.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 6,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 260-01",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [],
+    "details": "ArchEquip only. Hunters may purchase up to five 260-01 Antlerless White-tailed Deer B Licenses per hunter. Only valid in HDs 201 east of Hwy 93, 204, 240, 260, 261, 262, and 270.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 7,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 260-01",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 20-Nov 30",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [],
+    "details": "ArchEquip only. Hunters may purchase up to five 260-01 Antlerless White-tailed Deer B Licenses per hunter. Only valid in HDs 201 east of Hwy 93, 204, 240, 260, 261, 262, and 270.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 7,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 260-01",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "late",
+    "season_dates_text": "Dec 01-Jan 15",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [],
+    "details": "ArchEquip only. Hunters may purchase up to five 260-01 Antlerless White-tailed Deer B Licenses per hunter. Only valid in HDs 201 east of Hwy 93, 204, 240, 260, 261, 262, and 270.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 7,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 262-00",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "early",
+    "season_dates_text": "Aug 15-Sep 05",
+    "apply_by": "June 1",
+    "quota": "100",
+    "quota_range": "25-300",
+    "conditions": [],
+    "details": "ArchEquip, shotgun, traditional handgun,muzzleloader, or crossbow only.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 8,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 262-00",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "late",
+    "season_dates_text": "Dec 01-Jan 15",
+    "apply_by": "June 1",
+    "quota": "100",
+    "quota_range": "25-300",
+    "conditions": [],
+    "details": "ArchEquip, shotgun, traditional handgun,muzzleloader, or crossbow only.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 8,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 262-00",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "June 1",
+    "quota": "100",
+    "quota_range": "25-300",
+    "conditions": [],
+    "details": null,
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 9,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 262-00",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "100",
+    "quota_range": "25-300",
+    "conditions": [],
+    "details": null,
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 9,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 262-00",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "100",
+    "quota_range": "25-300",
+    "conditions": [],
+    "details": null,
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 9,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 262-02",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [],
+    "details": "Up to three 262-02 Deer B Licenses per hunter.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 10,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 262-02",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "early",
+    "season_dates_text": "Aug 15-Sep 05",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [],
+    "details": "ArchEquip, shotgun, traditional handgun, muzzleloader, or crossbow only. Up to three 262-02 Deer B Licenses per hunter.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 11,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 262-02",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [],
+    "details": "ArchEquip, shotgun, traditional handgun, muzzleloader, or crossbow only. Up to three 262-02 Deer B Licenses per hunter.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 11,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 262-02",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "late",
+    "season_dates_text": "Dec 01-Jan 15",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [],
+    "details": "ArchEquip, shotgun, traditional handgun, muzzleloader, or crossbow only. Up to three 262-02 Deer B Licenses per hunter.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 11,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Antlerless Elk",
+    "season_type": "early",
+    "season_dates_text": "Aug 15-Sep 05",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "ArchEquip only.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 13,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Antlerless Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "ArchEquip only.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 13,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 20-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "ArchEquip only.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 13,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Antlerless Elk",
+    "season_type": "late",
+    "season_dates_text": "Dec 01-Feb 15",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "ArchEquip only.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 13,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "permit",
+        "code": "PTHFV"
+      },
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 12,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 12-15 and hunters with a PTHFV.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 14,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "permit",
+        "code": "PTHFV"
+      },
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 12,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 12-15 and hunters with a PTHFV.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 14,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "ArchEquip only.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 15,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 20-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "ArchEquip only.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 15,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull Elk",
+    "season_type": "late",
+    "season_dates_text": "Dec 01-Jan 15",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "ArchEquip only.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 15,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk Permit: 262-45",
+    "opportunity": "Brow-tined Bull",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "April 1",
+    "quota": "20",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private land. Permit must be used with a valid General Elk License. Holders may not hunt Antlered Bull Elk in any other HDs during this described season.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 16,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk Permit: 262-45",
+    "opportunity": "Brow-tined Bull",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "April 1",
+    "quota": "20",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private land. Permit must be used with a valid General Elk License. Holders may not hunt Antlered Bull Elk in any other HDs during this described season.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 16,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 262-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "early",
+    "season_dates_text": "Aug 15-Sep 05",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "One per hunter. Only valid on private lands in HDs 204, 261, 262, and 270. Must purchase before start of general rifle season. Restrictions apply, season dates may vary, see each HD for more info.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 17,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 262-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "One per hunter. Only valid on private lands in HDs 204, 261, 262, and 270. Must purchase before start of general rifle season. Restrictions apply, season dates may vary, see each HD for more info.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 17,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 262-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "One per hunter. Only valid on private lands in HDs 204, 261, 262, and 270. Must purchase before start of general rifle season. Restrictions apply, season dates may vary, see each HD for more info.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 17,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  },
+  {
+    "hd_number": "HD 262",
+    "hd": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 262-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "One per hunter. Only valid on private lands in HDs 204, 261, 262, and 270. Must purchase before start of general rifle season. Restrictions apply, season dates may vary, see each HD for more info.",
+    "page_1based": 57,
+    "table_index": 0,
+    "source_row_index": 17,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      542.8582
+    ]
+  }
+]

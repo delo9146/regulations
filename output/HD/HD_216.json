@@ -1,0 +1,706 @@
+[
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 3,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 3,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 3,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 4,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Oct 31",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 4,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Nov 01-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 5,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 5,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Nov 01-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 10,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 10-15.",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 6,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 10,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 10-15.",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 6,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 216-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "June 1",
+    "quota": "25",
+    "quota_range": "5-200",
+    "conditions": [],
+    "details": "",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 7,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 216-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "25",
+    "quota_range": "5-200",
+    "conditions": [],
+    "details": "",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 7,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 216-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "25",
+    "quota_range": "5-200",
+    "conditions": [],
+    "details": "",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 7,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 216-01",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [],
+    "details": "Valid outside the National Forest boundary and NOT valid on BLM lands. One per hunter.",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 8,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 216-01",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [],
+    "details": "Valid outside the National Forest boundary and NOT valid on BLM lands. One per hunter.",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 8,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 216-01",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "late",
+    "season_dates_text": "Dec 01-Jan 01",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [],
+    "details": "Valid outside the National Forest boundary and NOT valid on BLM lands. One per hunter.",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 8,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 10,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 11,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 11,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "permit",
+        "code": "PTHFV"
+      },
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 12,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 12-15 and hunters with a PTHFV.",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 12,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "permit",
+        "code": "PTHFV"
+      },
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 12,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 12-15 and hunters with a PTHFV.",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 12,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 210-03",
+    "opportunity": "Antlerless Elk",
+    "season_type": "early",
+    "season_dates_text": "Aug 15-Oct 24",
+    "apply_by": "June 1",
+    "quota": "200",
+    "quota_range": "5-1,000",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Valid on private lands in HDs 211, 212, 216 and south portion of 210 (Rattling Gulch – Henderson Creek).",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 13,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 210-03",
+    "opportunity": "Antlerless Elk",
+    "season_type": "late",
+    "season_dates_text": "Dec 01-Jan 08",
+    "apply_by": "June 1",
+    "quota": "200",
+    "quota_range": "5-1,000",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Valid on private lands in HDs 211, 212, 216 and south portion of 210 (Rattling Gulch – Henderson Creek).",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 13,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 210-03",
+    "opportunity": "Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "200",
+    "quota_range": "5-1,000",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Valid on the above described private lands AND ALSO VALID on DNRC lands outside the National Forest Service boundary.",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 14,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 210-03",
+    "opportunity": "Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "200",
+    "quota_range": "5-1,000",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Valid on the above described private lands AND ALSO VALID on DNRC lands outside the National Forest Service boundary.",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 14,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 216-00",
+    "opportunity": "Antlerless Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "June 1",
+    "quota": "75",
+    "quota_range": "5-200",
+    "conditions": [],
+    "details": "",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 15,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 216-00",
+    "opportunity": "Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "75",
+    "quota_range": "5-200",
+    "conditions": [],
+    "details": "",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 15,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  },
+  {
+    "hd_number": "HD 216",
+    "hd": "HD 216 - West Rock Creek-Quigg Peak",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 216-00",
+    "opportunity": "Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "75",
+    "quota_range": "5-200",
+    "conditions": [],
+    "details": "",
+    "page_1based": 53,
+    "table_index": 0,
+    "source_row_index": 15,
+    "bbox": [
+      44.20000000000001,
+      37.0,
+      729.08,
+      493.31918333333334
+    ]
+  }
+]

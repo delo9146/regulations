@@ -1,0 +1,934 @@
+[
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 3,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 16",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 3,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Private land only.",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 4,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Private land only.",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 4,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Private land only.",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 4,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": null,
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 5,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 6,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 6,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 10,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 10-15.",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 7,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 10,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 10-15.",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 7,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 204-00",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "June 1",
+    "quota": "25",
+    "quota_range": "5-200",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private land.",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 8,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 204-00",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "25",
+    "quota_range": "5-200",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private land.",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 8,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 204-00",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "25",
+    "quota_range": "5-200",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private land.",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 8,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 260-01",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [],
+    "details": "ArchEquip only. Hunters may purchase up to five 260-01 Antlerless White-tailed Deer B Licenses per hunter. Only valid in HDs 201 east of Hwy 93, 204, 240, 260, 261, 262, and 270.",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 9,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 260-01",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 20-Nov 30",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [],
+    "details": "ArchEquip only. Hunters may purchase up to five 260-01 Antlerless White-tailed Deer B Licenses per hunter. Only valid in HDs 201 east of Hwy 93, 204, 240, 260, 261, 262, and 270.",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 9,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 260-01",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "late",
+    "season_dates_text": "Dec 01-Jan 15",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [],
+    "details": "ArchEquip only. Hunters may purchase up to five 260-01 Antlerless White-tailed Deer B Licenses per hunter. Only valid in HDs 201 east of Hwy 93, 204, 240, 260, 261, 262, and 270.",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 9,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 299-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "One per hunter. Only valid on private land in HDs 204, 240, 261, and 270.",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 10,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 299-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "One per hunter. Only valid on private land in HDs 204, 240, 261, and 270.",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 10,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 299-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "One per hunter. Only valid on private land in HDs 204, 240, 261, and 270.",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 10,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private lands in north portion of 204 (Eight Mile-Turah).",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 12,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Antlerless Elk",
+    "season_type": "late",
+    "season_dates_text": "Dec 01-Jan 8",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private lands in north portion of 204 (Eight Mile-Turah).",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 12,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 13,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 14,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 14,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "permit",
+        "code": "PTHFV"
+      },
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 12,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 12-15 and hunters with a PTHFV.",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 15,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "permit",
+        "code": "PTHFV"
+      },
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 12,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 12-15 and hunters with a PTHFV.",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 15,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 204-00",
+    "opportunity": "Antlerless Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "June 1",
+    "quota": "100",
+    "quota_range": "5-200",
+    "conditions": [],
+    "details": "",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 16,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 204-00",
+    "opportunity": "Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "100",
+    "quota_range": "5-200",
+    "conditions": [],
+    "details": "",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 16,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 204-00",
+    "opportunity": "Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "100",
+    "quota_range": "5-200",
+    "conditions": [],
+    "details": "",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 16,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 262-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "early",
+    "season_dates_text": "Aug 15-Sep 05",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "One per hunter. Only valid on private lands in HDs 204, 261, 262, and 270. Must purchase before start of general rifle season. Restrictions apply, season dates may vary, see each HD for more info.",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 17,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 262-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "One per hunter. Only valid on private lands in HDs 204, 261, 262, and 270. Must purchase before start of general rifle season. Restrictions apply, season dates may vary, see each HD for more info.",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 17,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 262-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "One per hunter. Only valid on private lands in HDs 204, 261, 262, and 270. Must purchase before start of general rifle season. Restrictions apply, season dates may vary, see each HD for more info.",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 17,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 262-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "One per hunter. Only valid on private lands in HDs 204, 261, 262, and 270. Must purchase before start of general rifle season. Restrictions apply, season dates may vary, see each HD for more info.",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 17,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  },
+  {
+    "hd_number": "HD 204",
+    "hd": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 262-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "late",
+    "season_dates_text": "Dec 01-Jan 8",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "One per hunter. Only valid on private lands in north portion of 204 (Eight Mile-Turah)",
+    "page_1based": 48,
+    "table_index": 0,
+    "source_row_index": 18,
+    "bbox": [
+      44.88,
+      37.0,
+      729.76,
+      458.0441
+    ]
+  }
+]

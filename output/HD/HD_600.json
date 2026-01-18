@@ -1,0 +1,464 @@
+[
+  {
+    "hd_number": "HD 600",
+    "hd": "HD 600 - North Hill-Blaine NOTE: HD 600 Check Restricted Area Legal Description (p 26-28) Rookery WMA Weapons Restriction Area",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 4,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 600",
+    "hd": "HD 600 - North Hill-Blaine NOTE: HD 600 Check Restricted Area Legal Description (p 26-28) Rookery WMA Weapons Restriction Area",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 4,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 600",
+    "hd": "HD 600 - North Hill-Blaine NOTE: HD 600 Check Restricted Area Legal Description (p 26-28) Rookery WMA Weapons Restriction Area",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 4,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 600",
+    "hd": "HD 600 - North Hill-Blaine NOTE: HD 600 Check Restricted Area Legal Description (p 26-28) Rookery WMA Weapons Restriction Area",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private land.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 5,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 600",
+    "hd": "HD 600 - North Hill-Blaine NOTE: HD 600 Check Restricted Area Legal Description (p 26-28) Rookery WMA Weapons Restriction Area",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private land.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 5,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 600",
+    "hd": "HD 600 - North Hill-Blaine NOTE: HD 600 Check Restricted Area Legal Description (p 26-28) Rookery WMA Weapons Restriction Area",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private land.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 5,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 600",
+    "hd": "HD 600 - North Hill-Blaine NOTE: HD 600 Check Restricted Area Legal Description (p 26-28) Rookery WMA Weapons Restriction Area",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 6,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 600",
+    "hd": "HD 600 - North Hill-Blaine NOTE: HD 600 Check Restricted Area Legal Description (p 26-28) Rookery WMA Weapons Restriction Area",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 6,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 600",
+    "hd": "HD 600 - North Hill-Blaine NOTE: HD 600 Check Restricted Area Legal Description (p 26-28) Rookery WMA Weapons Restriction Area",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 6,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 600",
+    "hd": "HD 600 - North Hill-Blaine NOTE: HD 600 Check Restricted Area Legal Description (p 26-28) Rookery WMA Weapons Restriction Area",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Deer B License: 600-01",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "June 1",
+    "quota": "500",
+    "quota_range": "500- 1,500",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private land.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 7,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 600",
+    "hd": "HD 600 - North Hill-Blaine NOTE: HD 600 Check Restricted Area Legal Description (p 26-28) Rookery WMA Weapons Restriction Area",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Deer B License: 600-01",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "500",
+    "quota_range": "500- 1,500",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private land.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 7,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 600",
+    "hd": "HD 600 - North Hill-Blaine NOTE: HD 600 Check Restricted Area Legal Description (p 26-28) Rookery WMA Weapons Restriction Area",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Deer B License: 600-01",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "500",
+    "quota_range": "500- 1,500",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private land.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 7,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 600",
+    "hd": "HD 600 - North Hill-Blaine NOTE: HD 600 Check Restricted Area Legal Description (p 26-28) Rookery WMA Weapons Restriction Area",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Deer B License: 006-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [],
+    "details": "Up to three per hunter. Valid in all R6 HDs.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 8,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 600",
+    "hd": "HD 600 - North Hill-Blaine NOTE: HD 600 Check Restricted Area Legal Description (p 26-28) Rookery WMA Weapons Restriction Area",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Deer B License: 006-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [],
+    "details": "Up to three per hunter. Valid in all R6 HDs.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 8,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 600",
+    "hd": "HD 600 - North Hill-Blaine NOTE: HD 600 Check Restricted Area Legal Description (p 26-28) Rookery WMA Weapons Restriction Area",
+    "region": "Region 6",
+    "species": "Deer",
+    "license": "Deer B License: 006-00",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [],
+    "details": "Up to three per hunter. Valid in all R6 HDs.",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 8,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 600",
+    "hd": "HD 600 - North Hill-Blaine NOTE: HD 600 Check Restricted Area Legal Description (p 26-28) Rookery WMA Weapons Restriction Area",
+    "region": "Region 6",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Either-sex Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 10,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 600",
+    "hd": "HD 600 - North Hill-Blaine NOTE: HD 600 Check Restricted Area Legal Description (p 26-28) Rookery WMA Weapons Restriction Area",
+    "region": "Region 6",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Either-sex Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 10,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  },
+  {
+    "hd_number": "HD 600",
+    "hd": "HD 600 - North Hill-Blaine NOTE: HD 600 Check Restricted Area Legal Description (p 26-28) Rookery WMA Weapons Restriction Area",
+    "region": "Region 6",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Either-sex Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 108,
+    "table_index": 0,
+    "source_row_index": 10,
+    "bbox": [
+      43.20000000000001,
+      36.559999999999945,
+      728.08,
+      558.6986
+    ]
+  }
+]

@@ -1,0 +1,883 @@
+{
+  "pdfPath": "C:\\Users\\airma\\OneDrive\\Desktop\\Hunting\\HuntingRegs\\data\\input\\Montana\\2025-deer-elk-antelope-regulations-final-for-web.pdf",
+  "total_pages": 141,
+  "total_tables_found": 118,
+  "total_hd_tables": 80,
+  "total_rule_records_written": 1261,
+  "hd_pages_sorted": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+  ],
+  "records_per_page": {
+    "40": 21,
+    "41": 11,
+    "42": 22,
+    "43": 21,
+    "44": 18,
+    "45": 19,
+    "46": 19,
+    "47": 18,
+    "48": 15,
+    "49": 15,
+    "50": 21,
+    "51": 15,
+    "52": 18,
+    "53": 17,
+    "54": 14,
+    "55": 16,
+    "56": 16,
+    "57": 14,
+    "58": 16,
+    "59": 20,
+    "60": 15,
+    "61": 19,
+    "62": 22,
+    "63": 10,
+    "64": 15,
+    "65": 16,
+    "66": 17,
+    "67": 13,
+    "68": 14,
+    "69": 15,
+    "70": 19,
+    "71": 19,
+    "72": 13,
+    "73": 14,
+    "74": 17,
+    "75": 19,
+    "76": 19,
+    "77": 17,
+    "78": 16,
+    "79": 16,
+    "80": 12,
+    "81": 18,
+    "82": 17,
+    "83": 16,
+    "84": 18,
+    "85": 16,
+    "86": 9,
+    "87": 10,
+    "88": 19,
+    "89": 16,
+    "90": 17,
+    "91": 11,
+    "92": 16,
+    "93": 17,
+    "94": 19,
+    "95": 17,
+    "96": 15,
+    "97": 16,
+    "98": 17,
+    "99": 15,
+    "100": 14,
+    "101": 12,
+    "102": 11,
+    "103": 20,
+    "104": 14,
+    "105": 19,
+    "106": 26,
+    "107": 11,
+    "108": 17,
+    "109": 9,
+    "110": 9,
+    "111": 15,
+    "112": 17,
+    "113": 10,
+    "114": 10,
+    "115": 10,
+    "116": 15,
+    "117": 8,
+    "118": 16,
+    "119": 16
+  },
+  "records_per_species": {
+    "Deer": 728,
+    "Elk": 521
+  },
+  "hd_title_first_seen": {
+    "HD 100": "HD 100 - North Kootenai NOTE: West Kootenai WMA closed Dec 02 - May 15.",
+    "HD 101": "HD 101 - Eureka NOTE : Woods Ranch WMA closed Dec 02 - May 15.",
+    "HD 103": "HD 103 - East Fisher - Pleasant Valley - Tally Lake NOTE: HD 103 Check Restricted Area Legal Description (p 26-28) Libby Big Game Archery Only Hunting Area.",
+    "HD 104": "HD 104 - Cabinets NOTE: Bull River WMA closed Dec 02 - May 15.",
+    "HD 110": "HD 110 - North Fork",
+    "HD 120": "HD 120 - Blacktail NOTE: HD 120 Check Restricted Area Legal Description (p 26-28) Smith Valley Weapons Restriction Area between Smith Lake Road and US Hwy 2 restricted to ArchEquip, shotgun, traditional handgun, muzzleloader, or crossbow only",
+    "HD 121": "HD 121 - West Clark Fork NOTE: Bull River WMA closed Dec 02 - May 15; Mount Silcox WMA closed Dec 02 - Apr 01.",
+    "HD 122": "HD 122 - Thompson River NOTE: Roundhorn WMA closed Dec 02 - May 01.",
+    "HD 123": "HD 123 - Clark Mountain",
+    "HD 124": "HD 124 - Arvilla",
+    "HD 130": "HD 130 - Swan NOTE: Swan River National Wildlife Refuge restricted to ArchEquip only.",
+    "HD 140": "HD 140 - Lower South Fork",
+    "HD 141": "HD 141 - Lower Middle Fork NOTE: HD 141 Check Restricted Area Legal Description (p 26-28) BNSF right-of-way from Marias Pass to the Java Creek Bridge",
+    "HD 150": "HD 150 - Upper South Fork NOTE: Backcountry - Remote location, access difficult.",
+    "HD 170": "HD 170 - Flathead River NOTE: HD 170 Check Restricted Area Legal Description, Flathead Weapons Restriction Area and Blasdel WPAs. Bad Rock Canyon WMA closed Dec. 2-May 15. Kuhns WMA closed Dec. 2 – April 1.",
+    "HD 200": "HD 200 - North St. Regis",
+    "HD 201": "HD 201 - Missoula - Ninemile - North Superior NOTE: Mount Jumbo WMA restricted to hunting with ArchEquip Only; closed Dec. 02 – May 1.",
+    "HD 202": "HD 202 - South Superior",
+    "HD 204": "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15.",
+    "HD 210": "HD 210 - John Long Range",
+    "HD 211": "HD 211 - Upper Rock Creek - Georgetown Lake",
+    "HD 212": "HD 212 - West Flint Range",
+    "HD 213": "HD 213 - East Flint Range NOTE: HD 213 Check Restricted Area Legal Description (p 26-28) Grant Kohrs Ranch near Deer Lodge; Portion of the State Prison Ranch property west of Deer Lodge; Prison Ranch Archery Only Area Legal description and map available from FWP-R2 406-542-5500, in Missoula. Hunters must contact Prison authorities between Aug 1 - Dec 15 of the current license year at 406-415-6351 for permission to access the Prison Ranch.",
+    "HD 214": "HD 214 - Mill Creek - Storm Lake",
+    "HD 215": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "HD 216": "HD 216 - West Rock Creek-Quigg Peak",
+    "HD 217": "HD 217 - Northwest Flint Range",
+    "HD 240": "HD 240 - West Bitterroot",
+    "HD 250": "HD 250 - West Fork Bitterroot",
+    "HD 260": "HD 260 - Bitterroot-Clark Fork Archery District NOTE: HD 260 Check Restricted Area Legal Description (p 26-28) Lee Metcalf Refuge; Bitterroot-Clark Fork Archery District Portion of HD 260 NOTE: Mostly private land - Access is difficult.",
+    "HD 261": "HD 261 - East Bitterroot NOTE: Calf Creek WMA closed Dec 02 - May 15.",
+    "HD 262": "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult.",
+    "HD 270": "HD 270 - East Fork Bitterroot",
+    "HD 280": "HD 280 - North Blackfoot NOTE: Backcountry - Remote location, access difficult.",
+    "HD 281": "HD 281 - Upper Blackfoot NOTE: Check restricted area legal descriptions (pg 26-27) Lincoln Closed Area; deer and elk hunting is restricted to archequip only.",
+    "HD 282": "HD 282 - Blackfoot-Clearwater WMA NOTE: Blackfoot-Clearwater WMA closed Dec 02 - May 15.",
+    "HD 284": "HD 284 - Lincoln Archery District NOTE: HD 284 Check Restricted Area Legal Description (p 26-28) Lincoln Closed Area; Deer and Elk hunting is restricted to ArchEquip Only.",
+    "HD 285": "HD 285 - Monture NOTE: HD 285 Check Restricted Area Legal Description (p 26-28) Seeley Lake Game Preserve is closed to all hunting.",
+    "HD 290": "HD 290 - Helmville-Ovando Archery District NOTE: HD 290 Check Restricted Area Legal Description (p 26-28) Aunt Molly WMA restricted to ArchEquip Only for all big game hunting; East Ovando Archery Area restricted to ArchEquip only for all big game hunting.",
+    "HD 291": "HD 291 - East Garnet Range",
+    "HD 292": "HD 292 - West Garnet Range",
+    "HD 293": "HD 293 - South Lincoln-Nevada Creek NOTE: Nevada Lake WMA closed Dec. 02 – May 15.",
+    "HD 298": "HD 298 - Ovando-Helmville",
+    "HD 301": "HD 301 - Hyalite-Portal",
+    "HD 302": "HD 302 - Tendoys",
+    "HD 303": "HD 303 - Lima Peaks-Nicholia",
+    "HD 304": "HD 304 - Spanish Peaks",
+    "HD 309": "HD 309 - Gallatin Valley Weapons Restriction Area NOTE: HD 309 Check Restricted Area Legal Description (p 26-28) Sourdough Exclusion Zone from within HD 309; Blackwood Exclusion Zone from within HD 309. NOTE: Deer and Elk hunting is restricted to ArchEquip, shotgun, traditional handgun, muzzleloader, or crossbow only, EXCEPT on some private lands which are excluded from the weapons restrictions - Map available at FWP-R3 HQ 406-577-7900, in Bozeman.",
+    "HD 310": "HD 310 - Upper Gallatin NOTE: HD 310 Check Restricted Area Legal Description (p 26-28) Gallatin Special Management Area closed to all deer and elk hunting except elk hunting by special permit only. NOTE: Gallatin WMA closed Dec 02 - May 15.",
+    "HD 311": "HD 311 - Lower Madison",
+    "HD 312": "HD 312 - West Bridger",
+    "HD 313": "HD 313 - Gardiner NOTE: HD 313 Check Restricted Area Legal Description (p 26-28) Beattie Gulch: Subject to closure of all hunting with 24 hours notice; Deckard Flats to Trail Creek; Gardiner closed area. NOTE: Dome Mountain WMA closed Dec 02 - May 15.",
+    "HD 314": "HD 314 - Upper Yellowstone West",
+    "HD 315": "HD 315 - West Slope Crazy Mountains NOTE: HD 315 Check Restricted Area Legal Description (p 26-28) Yellowstone River Islands",
+    "HD 316": "HD 316 - Absaroka NOTE: Backcountry - Remote location, access difficult.",
+    "HD 317": "HD 317 - Upper Yellowstone East NOTE: HD 317 Check Restricted Area Legal Description (p 26-28) Yellowstone River Islands",
+    "HD 318": "HD 318 - Butte-Basin",
+    "HD 319": "HD 319 - Fleecer - High Rye",
+    "HD 320": "HD 320 - Tobacco Root Mountains",
+    "HD 321": "HD 321 - West Big Hole - Mussigbrod",
+    "HD 322": "HD 322 - Ruby Mountains",
+    "HD 323": "HD 323 - Gravelly-Centennial NOTE: Wall Creek WMA, Rob Ledford WMA, Blacktail WMA are closed Dec 02 - May 15.",
+    "HD 324": "HD 324 - Blacktail Mountains",
+    "HD 329": "HD 329 - Big Hole Divide - Horse Prairie",
+    "HD 331": "HD 331 - Pioneer Mountains - East Big Hole NOTE: HD 331 Check Restricted Area Legal Description (p 26-28) Poindexter Slough FAS south of Dillon, restricted to ArchEquip, shotgun, traditional handgun, muzzleloader, or crossbow only.",
+    "HD 335": "HD 335 - Helena-South",
+    "HD 339": "HD 339 - Sieben-Sleeping Giant NOTE: HD 339 Check Restricted Area Legal Description (p 26-28) Gates of the Mountains Game Preserve NOTE: Canyon Creek WMA closed Dec 02 - May 15.",
+    "HD 340": "HD 340 - Highlands",
+    "HD 343": "HD 343 - Helena-North NOTE: Canyon Creek WMA closed Dec 02 - May 15.",
+    "HD 350": "HD 350 - Whitetail - Bull Mountains",
+    "HD 360": "HD 360 - Madison Range NOTE: HD 360 Check Restricted Area Legal Description (p 26-28) Ennis Airport Weapons Restriction Area; Jeffers Weapons Restriction Area NOTE: Bear Creek WMA closed Dec 02 - May 15.",
+    "HD 361": "HD 361 - Hebgen-Upper Madison",
+    "HD 370": "HD 370 - Bull Mountains",
+    "HD 380": "HD 380 - Radersburg NOTE: HD 380 Check Restricted Area Legal Description (p 26-28) Muskrat Valley Weapons Restriction Area; Townsend Weapons Restriction Area",
+    "HD 388": "HD 388 - Tenmile-Prickly Pear Valley NOTE: HD 388 Check Restricted Area Legal Description (p 26-28) Helena Valley Regulating Reservoir; Helena Valley Weapons Restriction Area. A large portion of this district is a weapons restriction area with ArchEquip, shotgun, traditional handgun, muzzleloader or crossbow only. A portion of this district does not have any weapon restrictions. See legal descriptions.",
+    "HD 390": "HD 390 - Sixteenmile Creek",
+    "HD 391": "HD 391 - Dry Creek-Avalanche NOTE: HD 391 Check Restricted Area Legal Description (p 26-28) Townsend Weapons Restriction Area",
+    "HD 392": "HD 392 - Avalanche-Gates of the Mountains NOTE: HD 392 Check Restricted Area Legal Description (p 26-28) Gates of the Mountains Game Preserve",
+    "HD 393": "HD 393 - East Bridger NOTE: HD 393 Check Restricted Area Legal Description (p 26-28) Yellowstone River Islands",
+    "HD 400": "HD 400 - Lower Marias River NOTE: Elk numbers are low and will be difficult to find.",
+    "HD 401": "HD 401 - Sweet Grass Hills",
+    "HD 403": "HD 403 - Cut Bank NOTE: Elk numbers are low and will be difficult to find.",
+    "HD 404": "HD 404 - Lower Teton River NOTE: HD 404 Check Restricted Area Legal Description (p 26-27) Teton-Spring Creek Cooperative Hunting Area (TSCA), Elk numbers are low and will be difficult to find.",
+    "HD 405": "HD 405 - Carter NOTE: Elk numbers are low and will be difficult to find.",
+    "HD 406": "HD 406 - Upper Marias-Dupuyer NOTE: Marias River WMA limited access permits for deer hunting. Check FWP website for info. Contact FWP-R4 HQ 406-454-5840, in Great Falls. Elk numbers are low and elk will be difficult to find.",
+    "HD 410": "HD 410 - Missouri River Breaks NOTE: HD 410 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: CMR National Wildlife Refuge and U.S. Army Corps of Engineers (ACOE) regulations may differ from these regulations, to include closed or weapons restricted areas. Hunters should contact the CMR at 406-538-8706 or the ACOE at 406-526-3411. Elk hunters in HD 410 may also hunt on islands in the Missouri River adjacent to where their elk permit is valid. Island is defined as land completely surrounded by water at the time of the hunt.",
+    "HD 411": "HD 411 - Snowy Mountains",
+    "HD 412": "HD 412 - Judith and Moccasin Mountains",
+    "HD 413": "HD 413 - North Little Belt Mountains NOTE: HD 413 Check Restricted Area Legal Description (p 26-28) Missouri River between the mouth of Sand Coulee Crk downstream to Great Falls city limits (this includes Park and Taylor Islands and all other unnamed islands) restricted to ArchEquip only.",
+    "HD 415": "HD 415 - Summit-North Fork Birch Creek",
+    "HD 416": "HD 416 - South Little Belt Mountains NOTE: HD 416 Check Restricted Area Legal Description (p 26-28) Smith River WMA. Smith River WMA closed Dec 02 - May 15.",
+    "HD 417": "HD 417 - Armells Creek NOTE: HD 417 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Elk hunters in HD 417 may also hunt on islands in the Missouri River adjacent to where their elk permit is valid. Island is defined as land completely surrounded by water at the time of the hunt.",
+    "HD 418": "HD 418 - South Judith Basin",
+    "HD 419": "HD 419 - Stanford NOTE: Elk numbers are low and elk will be difficult to find.",
+    "HD 420": "HD 420 - Judith River WMA-Sage Creek NOTE: Judith-River WMA Area Map and Rules available at FWP-R4 HQ 406-454-5840. Judith River WMA closed Dec 02 - May 15.",
+    "HD 421": "HD 421 - Birdtail Hills - South Dearborn",
+    "HD 422": "HD 422 - North Dearborn",
+    "HD 424": "HD 424 - Benchmark",
+    "HD 425": "HD 425 - Sun River WMA NOTE: Sun River WMA Area Map and Rules available at FWP-R4 HQ 406-454-5840. Sun River WMA closed Dec 02 - May 15.",
+    "HD 426": "HD 426 - Winifred NOTE: Beckman WMA Area Map and Rules available at FWP-R4 HQ 406-454-5840.",
+    "HD 441": "HD 441 - North Fork Birch Creek-Teton NOTE: Blackleaf WMA Area Map and Rules available at FWP-R4 HQ 406-454-5840. Blackleaf WMA closed Dec 02 - May 15.",
+    "HD 442": "HD 442 - Sun River",
+    "HD 444": "HD 444 - Lower Sun River NOTE: HD 444 Check Restricted Area Legal Description (p 26-28) Freezout Lake WMA, Teton County.",
+    "HD 445": "HD 445 - Hound Creek",
+    "HD 446": "HD 446 - Northeast Big Belt Mountains NOTE: HD 446 Check Restricted Area Legal Description (p 26-28) Smith River WMA. Smith River WMA closed Dec 02 - May 15.",
+    "HD 447": "HD 447 - Belt-Square Butte",
+    "HD 448": "HD 448 - North Judith Basin-Central Little Belts",
+    "HD 450": "HD 450 - Choteau NOTE: Ear Mountain WMA Area Map and Rules available at FWP-R4 HQ 406-454-5840. Ear Mountain WMA closed Dec 02 - May 15.",
+    "HD 451": "HD 451 - Southeast Big Belt Mountains",
+    "HD 452": "HD 452 - Castle Mountains",
+    "HD 455": "HD 455 - Beartooth WMA NOTE: HD 455 Check Restricted Area Legal Description (p 26-28) Gates of the Mountains Game Preserve NOTE: Special permit required to hunt Antlered Buck Mule Deer. Special permit required to hunt either-sex White-tailed Deer during the rifle season. Beartooth WMA Area Map and Rules available at FWP-R4 HQ 406-454-5840. Beartooth WMA closed Dec 02 - May 15.",
+    "HD 471": "HD 471 - Geraldine NOTE: Elk numbers are low and elk will be difficult to find.",
+    "HD 502": "HD 502 - Crow Line",
+    "HD 515": "HD 515 - Painted Robe",
+    "HD 525": "HD 525 - Beartooth - Absaroka NOTE: Check restricted area legal descriptions (p 26-28) Silver Run WMA closed to all hunting Dec 2 - May 14.",
+    "HD 535": "HD 535 - Southern Snowy Mountains",
+    "HD 540": "HD 540 - South Little Belt Mountains NOTE: Haymaker WMA closed to all hunting Dec 2 - May 14.",
+    "HD 555": "HD 555 - Pryor Mountains - Cottonwood Triangle",
+    "HD 565": "HD 565 - Upper Boulder",
+    "HD 575": "HD 575 - Absarokee",
+    "HD 580": "HD 580 - East Slope Crazy Mountains",
+    "HD 590": "HD 590 - Bull Mountains - Pine Ridge",
+    "HD 600": "HD 600 - North Hill-Blaine NOTE: HD 600 Check Restricted Area Legal Description (p 26-28) Rookery WMA Weapons Restriction Area",
+    "HD 620": "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game",
+    "HD 621": "HD 621 - Upper Missouri Breaks-West NOTE: HD 621 Check Restricted Area Legal Description (p 26-28) CMR National Wildlife Refuge, Slippery Ann elk viewing area closed to all hunting per refuge regulation 406-538-8706.; Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers; UL Bend National Wildlife Refuge. NOTE: Elk hunters in HDs 621 and 622 may also hunt on islands in the Missouri River adjacent to where their elk permit is valid. Island is defined as land completely surrounded by water at the time of the hunt.",
+    "HD 622": "HD 622 - Middle Missouri Breaks NOTE: HD 622 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers; UL Bend National Wildlife Refuge NOTE: Elk hunters in HDs 621 and 622 may also hunt on islands in the Missouri River adjacent to where their elk permit is valid. Island is defined as land completely surrounded by water at the time of the hunt.",
+    "HD 630": "HD 630 - South Valley - Lower Missouri Breaks NOTE: HD 630 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers",
+    "HD 640": "HD 640 - Northeast Montana NOTE: Elk numbers are low and will be difficult to find.",
+    "HD 650": "HD 650 - McCone-Richland NOTE: HD 650 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers NOTE: Elk numbers are low and will be difficult to find.",
+    "HD 652": "HD 652 - McCone-Garfield NOTE: HD 652 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers NOTE: Elk numbers are low and will be difficult to find.",
+    "HD 670": "HD 670 - North Phillips-Valley NOTE: Elk numbers are low and will be difficult to find.",
+    "HD 690": "HD 690 - South Hill-Blaine-Choteau NOTE: Elk primarily found on private land. Public access may be difficult and limited.",
+    "HD 700": "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult.",
+    "HD 701": "HD 701 - Sagebrush Prairie NOTE: Elk numbers are low and primarily found on private land. Public access may be difficult and limited.",
+    "HD 702": "HD 702 - Yellowstone Pine Hills NOTE: Elk primarily found on private land. Public access may be difficult and limited.",
+    "HD 703": "HD 703 - Grassland-Agriculture NOTE: Elk numbers are low and primarily found on private land. Public access may be difficult and limited.",
+    "HD 704": "HD 704 - Powder Pine Hills",
+    "HD 705": "HD 705 - Prairie/Pines-Juniper Breaks"
+  },
+  "hd_raw_variants": {
+    "HD 100": [
+      "HD 100 - North Kootenai NOTE: West Kootenai WMA closed Dec 02 - May 15."
+    ],
+    "HD 101": [
+      "HD 101 - Eureka NOTE : Woods Ranch WMA closed Dec 02 - May 15."
+    ],
+    "HD 103": [
+      "HD 103 - East Fisher - Pleasant Valley - Tally Lake NOTE: HD 103 Check Restricted Area Legal Description (p 26-28) Libby Big Game Archery Only Hunting Area."
+    ],
+    "HD 104": [
+      "HD 104 - Cabinets NOTE: Bull River WMA closed Dec 02 - May 15."
+    ],
+    "HD 110": [
+      "HD 110 - North Fork"
+    ],
+    "HD 120": [
+      "HD 120 - Blacktail - Continued NOTE: HD 120 Check Restricted Area Legal Description (p 26-28) Smith Valley Weapons Restriction Area between Smith Lake Road and US Hwy 2 restricted to ArchEquip, shotgun, traditional handgun, muzzleloader, or crossbow only",
+      "HD 120 - Blacktail NOTE: HD 120 Check Restricted Area Legal Description (p 26-28) Smith Valley Weapons Restriction Area between Smith Lake Road and US Hwy 2 restricted to ArchEquip, shotgun, traditional handgun, muzzleloader, or crossbow only"
+    ],
+    "HD 121": [
+      "HD 121 - West Clark Fork NOTE: Bull River WMA closed Dec 02 - May 15; Mount Silcox WMA closed Dec 02 - Apr 01."
+    ],
+    "HD 122": [
+      "HD 122 - Thompson River NOTE: Roundhorn WMA closed Dec 02 - May 01."
+    ],
+    "HD 123": [
+      "HD 123 - Clark Mountain"
+    ],
+    "HD 124": [
+      "HD 124 - Arvilla"
+    ],
+    "HD 130": [
+      "HD 130 - Swan NOTE: Swan River National Wildlife Refuge restricted to ArchEquip only."
+    ],
+    "HD 140": [
+      "HD 140 - Lower South Fork"
+    ],
+    "HD 141": [
+      "HD 141 - Lower Middle Fork NOTE: HD 141 Check Restricted Area Legal Description (p 26-28) BNSF right-of-way from Marias Pass to the Java Creek Bridge"
+    ],
+    "HD 150": [
+      "HD 150 - Upper South Fork NOTE: Backcountry - Remote location, access difficult."
+    ],
+    "HD 170": [
+      "HD 170 - Flathead River NOTE: HD 170 Check Restricted Area Legal Description, Flathead Weapons Restriction Area and Blasdel WPAs. Bad Rock Canyon WMA closed Dec. 2-May 15. Kuhns WMA closed Dec. 2 – April 1."
+    ],
+    "HD 200": [
+      "HD 200 - North St. Regis"
+    ],
+    "HD 201": [
+      "HD 201 - Missoula - Ninemile - North Superior NOTE: Mount Jumbo WMA restricted to hunting with ArchEquip Only; closed Dec. 02 – May 1."
+    ],
+    "HD 202": [
+      "HD 202 - South Superior"
+    ],
+    "HD 204": [
+      "HD 204 - North Sapphire NOTE: Threemile WMA closed Dec 02 - May 15."
+    ],
+    "HD 210": [
+      "HD 210 - John Long Range"
+    ],
+    "HD 211": [
+      "HD 211 - Upper Rock Creek - Georgetown Lake"
+    ],
+    "HD 212": [
+      "HD 212 - West Flint Range"
+    ],
+    "HD 213": [
+      "HD 213 - East Flint Range NOTE: HD 213 Check Restricted Area Legal Description (p 26-28) Grant Kohrs Ranch near Deer Lodge; Portion of the State Prison Ranch property west of Deer Lodge; Prison Ranch Archery Only Area Legal description and map available from FWP-R2 406-542-5500, in Missoula. Hunters must contact Prison authorities between Aug 1 - Dec 15 of the current license year at 406-415-6351 for permission to access the Prison Ranch."
+    ],
+    "HD 214": [
+      "HD 214 - Mill Creek - Storm Lake"
+    ],
+    "HD 215": [
+      "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15"
+    ],
+    "HD 216": [
+      "HD 216 - West Rock Creek-Quigg Peak"
+    ],
+    "HD 217": [
+      "HD 217 - Northwest Flint Range",
+      "HD 217 - Northwest Flint Range - Continued"
+    ],
+    "HD 240": [
+      "HD 240 - West Bitterroot",
+      "HD 240 - West Bitterroot - Continued"
+    ],
+    "HD 250": [
+      "HD 250 - West Fork Bitterroot"
+    ],
+    "HD 260": [
+      "HD 260 - Bitterroot-Clark Fork Archery District - Continued NOTE: Mostly private land - Access is difficult. NOTE: HD 260 Check Restricted Area Legal Description (p 26-28) Lee Metcalf Refuge; Bitterroot-Clark Fork Archery District Portion of HD 260.",
+      "HD 260 - Bitterroot-Clark Fork Archery District NOTE: HD 260 Check Restricted Area Legal Description (p 26-28) Lee Metcalf Refuge; Bitterroot-Clark Fork Archery District Portion of HD 260 NOTE: Mostly private land - Access is difficult."
+    ],
+    "HD 261": [
+      "HD 261 - East Bitterroot NOTE: Calf Creek WMA closed Dec 02 - May 15."
+    ],
+    "HD 262": [
+      "HD 262 - Bitterroot Farmlands NOTE: Private land - access may be difficult."
+    ],
+    "HD 270": [
+      "HD 270 - East Fork Bitterroot"
+    ],
+    "HD 280": [
+      "HD 280 - North Blackfoot NOTE: Backcountry - Remote location, access difficult."
+    ],
+    "HD 281": [
+      "HD 281 - Upper Blackfoot NOTE: Check restricted area legal descriptions (pg 26-27) Lincoln Closed Area; deer and elk hunting is restricted to archequip only."
+    ],
+    "HD 282": [
+      "HD 282 - Blackfoot-Clearwater WMA - Continued NOTE: Blackfoot-Clearwater WMA closed Dec 02 - May 15.",
+      "HD 282 - Blackfoot-Clearwater WMA NOTE: Blackfoot-Clearwater WMA closed Dec 02 - May 15."
+    ],
+    "HD 284": [
+      "HD 284 - Lincoln Archery District NOTE: HD 284 Check Restricted Area Legal Description (p 26-28) Lincoln Closed Area; Deer and Elk hunting is restricted to ArchEquip Only."
+    ],
+    "HD 285": [
+      "HD 285 - Monture NOTE: HD 285 Check Restricted Area Legal Description (p 26-28) Seeley Lake Game Preserve is closed to all hunting."
+    ],
+    "HD 290": [
+      "HD 290 - Helmville-Ovando Archery District NOTE: HD 290 Check Restricted Area Legal Description (p 26-28) Aunt Molly WMA restricted to ArchEquip Only for all big game hunting; East Ovando Archery Area restricted to ArchEquip only for all big game hunting."
+    ],
+    "HD 291": [
+      "HD 291 - East Garnet Range"
+    ],
+    "HD 292": [
+      "HD 292 - West Garnet Range"
+    ],
+    "HD 293": [
+      "HD 293 - South Lincoln-Nevada Creek NOTE: Nevada Lake WMA closed Dec. 02 – May 15."
+    ],
+    "HD 298": [
+      "HD 298 - Ovando-Helmville",
+      "HD 298 - Ovando-Helmville - Continued"
+    ],
+    "HD 301": [
+      "HD 301 - Hyalite-Portal"
+    ],
+    "HD 302": [
+      "HD 302 - Tendoys"
+    ],
+    "HD 303": [
+      "HD 303 - Lima Peaks-Nicholia"
+    ],
+    "HD 304": [
+      "HD 304 - Spanish Peaks"
+    ],
+    "HD 309": [
+      "HD 309 - Gallatin Valley Weapons Restriction Area NOTE: HD 309 Check Restricted Area Legal Description (p 26-28) Sourdough Exclusion Zone from within HD 309; Blackwood Exclusion Zone from within HD 309. NOTE: Deer and Elk hunting is restricted to ArchEquip, shotgun, traditional handgun, muzzleloader, or crossbow only, EXCEPT on some private lands which are excluded from the weapons restrictions - Map available at FWP-R3 HQ 406-577-7900, in Bozeman."
+    ],
+    "HD 310": [
+      "HD 310 - Upper Gallatin NOTE: HD 310 Check Restricted Area Legal Description (p 26-28) Gallatin Special Management Area closed to all deer and elk hunting except elk hunting by special permit only. NOTE: Gallatin WMA closed Dec 02 - May 15."
+    ],
+    "HD 311": [
+      "HD 311 - Lower Madison"
+    ],
+    "HD 312": [
+      "HD 312 - West Bridger"
+    ],
+    "HD 313": [
+      "HD 313 - Gardiner NOTE: HD 313 Check Restricted Area Legal Description (p 26-28) Beattie Gulch: Subject to closure of all hunting with 24 hours notice; Deckard Flats to Trail Creek; Gardiner closed area. NOTE: Dome Mountain WMA closed Dec 02 - May 15."
+    ],
+    "HD 314": [
+      "HD 314 - Upper Yellowstone West",
+      "HD 314 - Upper Yellowstone West - Continued"
+    ],
+    "HD 315": [
+      "HD 315 - West Slope Crazy Mountains NOTE: HD 315 Check Restricted Area Legal Description (p 26-28) Yellowstone River Islands"
+    ],
+    "HD 316": [
+      "HD 316 - Absaroka NOTE: Backcountry - Remote location, access difficult."
+    ],
+    "HD 317": [
+      "HD 317 - Upper Yellowstone East NOTE: HD 317 Check Restricted Area Legal Description (p 26-28) Yellowstone River Islands"
+    ],
+    "HD 318": [
+      "HD 318 - Butte-Basin",
+      "HD 318 - Butte-Basin - Continued"
+    ],
+    "HD 319": [
+      "HD 319 - Fleecer - High Rye"
+    ],
+    "HD 320": [
+      "HD 320 - Tobacco Root Mountains"
+    ],
+    "HD 321": [
+      "HD 321 - West Big Hole - Mussigbrod"
+    ],
+    "HD 322": [
+      "HD 322 - Ruby Mountains"
+    ],
+    "HD 323": [
+      "HD 323 - Gravelly-Centennial NOTE: Wall Creek WMA, Rob Ledford WMA, Blacktail WMA are closed Dec 02 - May 15."
+    ],
+    "HD 324": [
+      "HD 324 - Blacktail Mountains"
+    ],
+    "HD 329": [
+      "HD 329 - Big Hole Divide - Horse Prairie"
+    ],
+    "HD 331": [
+      "HD 331 - Pioneer Mountains - East Big Hole NOTE: HD 331 Check Restricted Area Legal Description (p 26-28) Poindexter Slough FAS south of Dillon, restricted to ArchEquip, shotgun, traditional handgun, muzzleloader, or crossbow only."
+    ],
+    "HD 335": [
+      "HD 335 - Helena-South"
+    ],
+    "HD 339": [
+      "HD 339 - Sieben-Sleeping Giant NOTE: HD 339 Check Restricted Area Legal Description (p 26-28) Gates of the Mountains Game Preserve NOTE: Canyon Creek WMA closed Dec 02 - May 15."
+    ],
+    "HD 340": [
+      "HD 340 - Highlands"
+    ],
+    "HD 343": [
+      "HD 343 - Helena-North NOTE: Canyon Creek WMA closed Dec 02 - May 15."
+    ],
+    "HD 350": [
+      "HD 350 - Whitetail - Bull Mountains"
+    ],
+    "HD 360": [
+      "HD 360 - Madison Range NOTE: HD 360 Check Restricted Area Legal Description (p 26-28) Ennis Airport Weapons Restriction Area; Jeffers Weapons Restriction Area NOTE: Bear Creek WMA closed Dec 02 - May 15."
+    ],
+    "HD 361": [
+      "HD 361 - Hebgen-Upper Madison"
+    ],
+    "HD 370": [
+      "HD 370 - Bull Mountains"
+    ],
+    "HD 380": [
+      "HD 380 - Radersburg NOTE: HD 380 Check Restricted Area Legal Description (p 26-28) Muskrat Valley Weapons Restriction Area; Townsend Weapons Restriction Area"
+    ],
+    "HD 388": [
+      "HD 388 - Tenmile-Prickly Pear Valley NOTE: HD 388 Check Restricted Area Legal Description (p 26-28) Helena Valley Regulating Reservoir; Helena Valley Weapons Restriction Area. A large portion of this district is a weapons restriction area with ArchEquip, shotgun, traditional handgun, muzzleloader or crossbow only. A portion of this district does not have any weapon restrictions. See legal descriptions."
+    ],
+    "HD 390": [
+      "HD 390 - Sixteenmile Creek"
+    ],
+    "HD 391": [
+      "HD 391 - Dry Creek-Avalanche - Continued",
+      "HD 391 - Dry Creek-Avalanche NOTE: HD 391 Check Restricted Area Legal Description (p 26-28) Townsend Weapons Restriction Area"
+    ],
+    "HD 392": [
+      "HD 392 - Avalanche-Gates of the Mountains NOTE: HD 392 Check Restricted Area Legal Description (p 26-28) Gates of the Mountains Game Preserve"
+    ],
+    "HD 393": [
+      "HD 393 - East Bridger - Continued NOTE: HD 393 Check Restricted Area Legal Description (p 26-28) Yellowstone River Islands",
+      "HD 393 - East Bridger NOTE: HD 393 Check Restricted Area Legal Description (p 26-28) Yellowstone River Islands"
+    ],
+    "HD 400": [
+      "HD 400 - Lower Marias River NOTE: Elk numbers are low and will be difficult to find."
+    ],
+    "HD 401": [
+      "HD 401 - Sweet Grass Hills"
+    ],
+    "HD 403": [
+      "HD 403 - Cut Bank - Continued NOTE: Elk numbers are low and will be difficult to find.",
+      "HD 403 - Cut Bank NOTE: Elk numbers are low and will be difficult to find."
+    ],
+    "HD 404": [
+      "HD 404 - Lower Teton River NOTE: HD 404 Check Restricted Area Legal Description (p 26-27) Teton-Spring Creek Cooperative Hunting Area (TSCA), Elk numbers are low and will be difficult to find."
+    ],
+    "HD 405": [
+      "HD 405 - Carter NOTE: Elk numbers are low and will be difficult to find."
+    ],
+    "HD 406": [
+      "HD 406 - Upper Marias-Dupuyer NOTE: Marias River WMA limited access permits for deer hunting. Check FWP website for info. Contact FWP-R4 HQ 406-454-5840, in Great Falls. Elk numbers are low and elk will be difficult to find."
+    ],
+    "HD 410": [
+      "HD 410 - Missouri River Breaks NOTE: HD 410 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: CMR National Wildlife Refuge and U.S. Army Corps of Engineers (ACOE) regulations may differ from these regulations, to include closed or weapons restricted areas. Hunters should contact the CMR at 406-538-8706 or the ACOE at 406-526-3411. Elk hunters in HD 410 may also hunt on islands in the Missouri River adjacent to where their elk permit is valid. Island is defined as land completely surrounded by water at the time of the hunt."
+    ],
+    "HD 411": [
+      "HD 411 - Snowy Mountains"
+    ],
+    "HD 412": [
+      "HD 412 - Judith and Moccasin Mountains"
+    ],
+    "HD 413": [
+      "HD 413 - North Little Belt Mountains NOTE: HD 413 Check Restricted Area Legal Description (p 26-28) Missouri River between the mouth of Sand Coulee Crk downstream to Great Falls city limits (this includes Park and Taylor Islands and all other unnamed islands) restricted to ArchEquip only."
+    ],
+    "HD 415": [
+      "HD 415 - Summit-North Fork Birch Creek"
+    ],
+    "HD 416": [
+      "HD 416 - South Little Belt Mountains NOTE: HD 416 Check Restricted Area Legal Description (p 26-28) Smith River WMA. Smith River WMA closed Dec 02 - May 15."
+    ],
+    "HD 417": [
+      "HD 417 - Armells Creek NOTE: HD 417 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Elk hunters in HD 417 may also hunt on islands in the Missouri River adjacent to where their elk permit is valid. Island is defined as land completely surrounded by water at the time of the hunt."
+    ],
+    "HD 418": [
+      "HD 418 - South Judith Basin"
+    ],
+    "HD 419": [
+      "HD 419 - Stanford NOTE: Elk numbers are low and elk will be difficult to find."
+    ],
+    "HD 420": [
+      "HD 420 - Judith River WMA-Sage Creek NOTE: Judith-River WMA Area Map and Rules available at FWP-R4 HQ 406-454-5840. Judith River WMA closed Dec 02 - May 15."
+    ],
+    "HD 421": [
+      "HD 421 - Birdtail Hills - South Dearborn"
+    ],
+    "HD 422": [
+      "HD 422 - North Dearborn"
+    ],
+    "HD 424": [
+      "HD 424 - Benchmark"
+    ],
+    "HD 425": [
+      "HD 425 - Sun River WMA NOTE: Sun River WMA Area Map and Rules available at FWP-R4 HQ 406-454-5840. Sun River WMA closed Dec 02 - May 15."
+    ],
+    "HD 426": [
+      "HD 426 - Winifred NOTE: Beckman WMA Area Map and Rules available at FWP-R4 HQ 406-454-5840."
+    ],
+    "HD 441": [
+      "HD 441 - North Fork Birch Creek-Teton - Continued NOTE: Blackleaf WMA Area Map and Rules available at FWP-R4 HQ 406-454-5840. Blackleaf WMA closed Dec 02 - May 15.",
+      "HD 441 - North Fork Birch Creek-Teton NOTE: Blackleaf WMA Area Map and Rules available at FWP-R4 HQ 406-454-5840. Blackleaf WMA closed Dec 02 - May 15."
+    ],
+    "HD 442": [
+      "HD 442 - Sun River"
+    ],
+    "HD 444": [
+      "HD 444 - Lower Sun River NOTE: HD 444 Check Restricted Area Legal Description (p 26-28) Freezout Lake WMA, Teton County."
+    ],
+    "HD 445": [
+      "HD 445 - Hound Creek"
+    ],
+    "HD 446": [
+      "HD 446 - Northeast Big Belt Mountains NOTE: HD 446 Check Restricted Area Legal Description (p 26-28) Smith River WMA. Smith River WMA closed Dec 02 - May 15."
+    ],
+    "HD 447": [
+      "HD 447 - Belt-Square Butte"
+    ],
+    "HD 448": [
+      "HD 448 - North Judith Basin-Central Little Belts"
+    ],
+    "HD 450": [
+      "HD 450 - Choteau NOTE: Ear Mountain WMA Area Map and Rules available at FWP-R4 HQ 406-454-5840. Ear Mountain WMA closed Dec 02 - May 15."
+    ],
+    "HD 451": [
+      "HD 451 - Southeast Big Belt Mountains"
+    ],
+    "HD 452": [
+      "HD 452 - Castle Mountains"
+    ],
+    "HD 455": [
+      "HD 455 - Beartooth WMA NOTE: HD 455 Check Restricted Area Legal Description (p 26-28) Gates of the Mountains Game Preserve NOTE: Special permit required to hunt Antlered Buck Mule Deer. Special permit required to hunt either-sex White-tailed Deer during the rifle season. Beartooth WMA Area Map and Rules available at FWP-R4 HQ 406-454-5840. Beartooth WMA closed Dec 02 - May 15."
+    ],
+    "HD 471": [
+      "HD 471 - Geraldine NOTE: Elk numbers are low and elk will be difficult to find."
+    ],
+    "HD 502": [
+      "HD 502 - Crow Line"
+    ],
+    "HD 515": [
+      "HD 515 - Painted Robe"
+    ],
+    "HD 525": [
+      "HD 525 - Beartooth - Absaroka NOTE: Check restricted area legal descriptions (p 26-28) Silver Run WMA closed to all hunting Dec 2 - May 14."
+    ],
+    "HD 535": [
+      "HD 535 - Southern Snowy Mountains"
+    ],
+    "HD 540": [
+      "HD 540 - South Little Belt Mountains NOTE: Haymaker WMA closed to all hunting Dec 2 - May 14."
+    ],
+    "HD 555": [
+      "HD 555 - Pryor Mountains - Cottonwood Triangle"
+    ],
+    "HD 565": [
+      "HD 565 - Upper Boulder"
+    ],
+    "HD 575": [
+      "HD 575 - Absarokee"
+    ],
+    "HD 580": [
+      "HD 580 - East Slope Crazy Mountains"
+    ],
+    "HD 590": [
+      "HD 590 - Bull Mountains - Pine Ridge"
+    ],
+    "HD 600": [
+      "HD 600 - North Hill-Blaine NOTE: HD 600 Check Restricted Area Legal Description (p 26-28) Rookery WMA Weapons Restriction Area"
+    ],
+    "HD 620": [
+      "HD 620 - South Phillips NOTE: HD 620 Check Restricted Area Legal Description (p 26-28) Bowdoin NWR closed hunting of big game"
+    ],
+    "HD 621": [
+      "HD 621 - Upper Missouri Breaks-West NOTE: HD 621 Check Restricted Area Legal Description (p 26-28) CMR National Wildlife Refuge, Slippery Ann elk viewing area closed to all hunting per refuge regulation 406-538-8706.; Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers; UL Bend National Wildlife Refuge. NOTE: Elk hunters in HDs 621 and 622 may also hunt on islands in the Missouri River adjacent to where their elk permit is valid. Island is defined as land completely surrounded by water at the time of the hunt."
+    ],
+    "HD 622": [
+      "HD 622 - Middle Missouri Breaks NOTE: HD 622 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers; UL Bend National Wildlife Refuge NOTE: Elk hunters in HDs 621 and 622 may also hunt on islands in the Missouri River adjacent to where their elk permit is valid. Island is defined as land completely surrounded by water at the time of the hunt."
+    ],
+    "HD 630": [
+      "HD 630 - South Valley - Lower Missouri Breaks NOTE: HD 630 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers"
+    ],
+    "HD 640": [
+      "HD 640 - Northeast Montana NOTE: Elk numbers are low and will be difficult to find."
+    ],
+    "HD 650": [
+      "HD 650 - McCone-Richland NOTE: HD 650 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers NOTE: Elk numbers are low and will be difficult to find."
+    ],
+    "HD 652": [
+      "HD 652 - McCone-Garfield NOTE: HD 652 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers NOTE: Elk numbers are low and will be difficult to find."
+    ],
+    "HD 670": [
+      "HD 670 - North Phillips-Valley NOTE: Elk numbers are low and will be difficult to find."
+    ],
+    "HD 690": [
+      "HD 690 - South Hill-Blaine-Choteau NOTE: Elk primarily found on private land. Public access may be difficult and limited."
+    ],
+    "HD 700": [
+      "HD 700 - Missouri Breaks-Prairie NOTE: HD 700 Check Restricted Area Legal Description (p 26-28) Charles M. Russell (CMR) National Wildlife Refuge and U.S. Army Corps of Engineers. NOTE: Public access to elk is limited and difficult."
+    ],
+    "HD 701": [
+      "HD 701 - Sagebrush Prairie NOTE: Elk numbers are low and primarily found on private land. Public access may be difficult and limited."
+    ],
+    "HD 702": [
+      "HD 702 - Yellowstone Pine Hills NOTE: Elk primarily found on private land. Public access may be difficult and limited."
+    ],
+    "HD 703": [
+      "HD 703 - Grassland-Agriculture NOTE: Elk numbers are low and primarily found on private land. Public access may be difficult and limited."
+    ],
+    "HD 704": [
+      "HD 704 - Powder Pine Hills"
+    ],
+    "HD 705": [
+      "HD 705 - Prairie/Pines-Juniper Breaks"
+    ]
+  },
+  "records_per_hd": {
+    "HD 100": 10,
+    "HD 101": 11,
+    "HD 103": 11,
+    "HD 104": 10,
+    "HD 110": 7,
+    "HD 120": 7,
+    "HD 121": 10,
+    "HD 122": 9,
+    "HD 123": 9,
+    "HD 124": 9,
+    "HD 130": 8,
+    "HD 140": 6,
+    "HD 141": 5,
+    "HD 150": 5,
+    "HD 170": 7,
+    "HD 200": 7,
+    "HD 201": 11,
+    "HD 202": 7,
+    "HD 204": 15,
+    "HD 210": 15,
+    "HD 211": 10,
+    "HD 212": 11,
+    "HD 213": 15,
+    "HD 214": 6,
+    "HD 215": 12,
+    "HD 216": 12,
+    "HD 217": 11,
+    "HD 240": 14,
+    "HD 250": 6,
+    "HD 260": 7,
+    "HD 261": 13,
+    "HD 262": 14,
+    "HD 270": 16,
+    "HD 280": 6,
+    "HD 281": 9,
+    "HD 282": 8,
+    "HD 284": 3,
+    "HD 285": 9,
+    "HD 290": 9,
+    "HD 291": 10,
+    "HD 292": 9,
+    "HD 293": 9,
+    "HD 298": 6,
+    "HD 301": 8,
+    "HD 302": 7,
+    "HD 303": 8,
+    "HD 304": 7,
+    "HD 309": 9,
+    "HD 310": 6,
+    "HD 311": 11,
+    "HD 312": 13,
+    "HD 313": 9,
+    "HD 314": 12,
+    "HD 315": 8,
+    "HD 316": 6,
+    "HD 317": 8,
+    "HD 318": 9,
+    "HD 319": 8,
+    "HD 320": 7,
+    "HD 321": 6,
+    "HD 322": 7,
+    "HD 323": 7,
+    "HD 324": 7,
+    "HD 329": 7,
+    "HD 331": 10,
+    "HD 335": 9,
+    "HD 339": 10,
+    "HD 340": 10,
+    "HD 343": 9,
+    "HD 350": 9,
+    "HD 360": 8,
+    "HD 361": 8,
+    "HD 370": 8,
+    "HD 380": 16,
+    "HD 388": 12,
+    "HD 390": 10,
+    "HD 391": 13,
+    "HD 392": 8,
+    "HD 393": 9,
+    "HD 400": 11,
+    "HD 401": 11,
+    "HD 403": 9,
+    "HD 404": 7,
+    "HD 405": 7,
+    "HD 406": 9,
+    "HD 410": 10,
+    "HD 411": 14,
+    "HD 412": 12,
+    "HD 413": 9,
+    "HD 415": 6,
+    "HD 416": 6,
+    "HD 417": 10,
+    "HD 418": 6,
+    "HD 419": 8,
+    "HD 420": 8,
+    "HD 421": 7,
+    "HD 422": 10,
+    "HD 424": 8,
+    "HD 425": 11,
+    "HD 426": 10,
+    "HD 441": 12,
+    "HD 442": 10,
+    "HD 444": 7,
+    "HD 445": 9,
+    "HD 446": 7,
+    "HD 447": 10,
+    "HD 448": 8,
+    "HD 450": 7,
+    "HD 451": 7,
+    "HD 452": 7,
+    "HD 455": 5,
+    "HD 471": 7,
+    "HD 502": 11,
+    "HD 515": 9,
+    "HD 525": 11,
+    "HD 535": 14,
+    "HD 540": 10,
+    "HD 555": 9,
+    "HD 565": 5,
+    "HD 575": 10,
+    "HD 580": 11,
+    "HD 590": 11,
+    "HD 600": 6,
+    "HD 620": 11,
+    "HD 621": 9,
+    "HD 622": 9,
+    "HD 630": 9,
+    "HD 640": 6,
+    "HD 650": 6,
+    "HD 652": 5,
+    "HD 670": 6,
+    "HD 690": 10,
+    "HD 700": 10,
+    "HD 701": 10,
+    "HD 702": 15,
+    "HD 703": 8,
+    "HD 704": 16,
+    "HD 705": 16
+  }
+}

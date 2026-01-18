@@ -1,0 +1,689 @@
+[
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 12,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlered Buck Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 16",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 12,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 10,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 10-15. Only valid outside National Forest boundary and NOT valid on FWP WMAs or BLM lands.",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 13,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 10,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 10-15. Only valid outside National Forest boundary and NOT valid on FWP WMAs or BLM lands.",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 13,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 10,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 10-15. Only valid outside National Forest boundary and NOT valid on FWP WMAs or BLM lands.",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 13,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 14,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 14,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "General Deer License",
+    "opportunity": "Either-sex White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 14,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 215-00",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "June 1",
+    "quota": "75",
+    "quota_range": "25-100",
+    "conditions": [],
+    "details": "Only valid outside the National Forest boundary and Not valid on FWP WMAs or BLM lands.",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 15,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 215-00",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "75",
+    "quota_range": "25-100",
+    "conditions": [],
+    "details": "Only valid outside the National Forest boundary and Not valid on FWP WMAs or BLM lands.",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 15,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 215-00",
+    "opportunity": "Antlerless Mule Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "75",
+    "quota_range": "25-100",
+    "conditions": [],
+    "details": "Only valid outside the National Forest boundary and Not valid on FWP WMAs or BLM lands.",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 15,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 215-02",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [],
+    "details": "Valid outside the National Forest boundary and NOT valid on FWP WMAs or BLM lands. One per hunter.",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 16,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 215-02",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [],
+    "details": "Valid outside the National Forest boundary and NOT valid on FWP WMAs or BLM lands. One per hunter.",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 16,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 215-02",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [],
+    "details": "Valid outside the National Forest boundary and NOT valid on FWP WMAs or BLM lands. One per hunter.",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 16,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Deer",
+    "license": "Deer B License: 215-02",
+    "opportunity": "Antlerless White-tailed Deer",
+    "season_type": "late",
+    "season_dates_text": "Dec 01-Jan 01",
+    "apply_by": "OTC: June 15",
+    "quota": "UNL",
+    "quota_range": "UNL",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private lands outside the National Forest boundary and NOT valid on FWP WMAs or BLM lands. One per hunter.",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 17,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 19,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 20,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [],
+    "details": "",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 20,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "permit",
+        "code": "PTHFV"
+      },
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 12,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 12-15 and hunters with a PTHFV.",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 21,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "General Elk License",
+    "opportunity": "Brow-tined Bull or Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "-",
+    "quota": "-",
+    "quota_range": "-",
+    "conditions": [
+      {
+        "type": "permit",
+        "code": "PTHFV"
+      },
+      {
+        "type": "hunter_eligibility",
+        "subtype": "youth",
+        "min_age": 12,
+        "max_age": 15
+      }
+    ],
+    "details": "Only youth ages 12-15 and hunters with a PTHFV.",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 21,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 215-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "archery",
+    "season_dates_text": "Sep 06-Oct 19",
+    "apply_by": "June 1",
+    "quota": "250",
+    "quota_range": "5-500",
+    "conditions": [],
+    "details": "",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 22,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 215-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "250",
+    "quota_range": "5-500",
+    "conditions": [],
+    "details": "",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 22,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 215-01",
+    "opportunity": "Antlerless Elk",
+    "season_type": "muzzleloader",
+    "season_dates_text": "Dec 13-Dec 21",
+    "apply_by": "June 1",
+    "quota": "250",
+    "quota_range": "5-500",
+    "conditions": [],
+    "details": "",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 22,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 215-02",
+    "opportunity": "Antlerless Elk",
+    "season_type": "early",
+    "season_dates_text": "Aug 15-Oct 24",
+    "apply_by": "June 1",
+    "quota": "400",
+    "quota_range": "5-800",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private lands and NOT VALID east of Brown's Gulch Creek.",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 23,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 215-02",
+    "opportunity": "Antlerless Elk",
+    "season_type": "general",
+    "season_dates_text": "Oct 25-Nov 30",
+    "apply_by": "June 1",
+    "quota": "400",
+    "quota_range": "5-800",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private lands and DNRC lands outside the National Forest boundary. NOT VALID on FWP WMAs or east of Brown's Gulch Creek.",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 24,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  },
+  {
+    "hd_number": "HD 215",
+    "hd": "HD 215 - East Deer Lodge NOTE: HD 215 Check Restricted Area Legal Description (p 26-28) Warm Springs WMA; Spotted Dog WMA closed Dec 02 – May 15",
+    "region": "Region 2",
+    "species": "Elk",
+    "license": "Elk B License: 215-02",
+    "opportunity": "Antlerless Elk",
+    "season_type": "late",
+    "season_dates_text": "Dec 01-Jan 08",
+    "apply_by": "June 1",
+    "quota": "400",
+    "quota_range": "5-800",
+    "conditions": [
+      {
+        "type": "land",
+        "access": "private_only"
+      }
+    ],
+    "details": "Only valid on private lands and DNRC lands outside the National Forest boundary. NOT VALID on FWP WMAs or east of Brown's Gulch Creek.",
+    "page_1based": 52,
+    "table_index": 0,
+    "source_row_index": 24,
+    "bbox": [
+      43.20000000000001,
+      37.0,
+      728.08,
+      555.2785
+    ]
+  }
+]
